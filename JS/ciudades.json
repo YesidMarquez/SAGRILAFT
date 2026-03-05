@@ -1,0 +1,1128 @@
+
+[
+{"cdacodigo":"15176 ","cdadescri":"CHIQUINQUIRA - BOYACA"}
+,{"cdacodigo":"15180 ","cdadescri":"CHISCAS - BOYACA"}
+,{"cdacodigo":"15183 ","cdadescri":"CHITA - BOYACA"}
+,{"cdacodigo":"15185 ","cdadescri":"CHITARAQUE - BOYACA"}
+,{"cdacodigo":"15187 ","cdadescri":"CHIVATA - BOYACA"}
+,{"cdacodigo":"15189 ","cdadescri":"CIENEGA - BOYACA"}
+,{"cdacodigo":"15204 ","cdadescri":"COMBITA - BOYACA"}
+,{"cdacodigo":"15212 ","cdadescri":"COPER - BOYACA"}
+,{"cdacodigo":"15215 ","cdadescri":"CORRALES - BOYACA"}
+,{"cdacodigo":"15218 ","cdadescri":"COVARACHIA - BOYACA"}
+,{"cdacodigo":"15223 ","cdadescri":"CUBARA - BOYACA"}
+,{"cdacodigo":"15224 ","cdadescri":"CUCAITA - BOYACA"}
+,{"cdacodigo":"15226 ","cdadescri":"CUITIVA - BOYACA"}
+,{"cdacodigo":"15232 ","cdadescri":"CHIQUIZA - BOYACA"}
+,{"cdacodigo":"15236 ","cdadescri":"CHIVOR - BOYACA"}
+,{"cdacodigo":"15244 ","cdadescri":"EL COCUY - BOYACA"}
+,{"cdacodigo":"15248 ","cdadescri":"EL ESPINO - BOYACA"}
+,{"cdacodigo":"15272 ","cdadescri":"FIRAVITOBA - BOYACA"}
+,{"cdacodigo":"15276 ","cdadescri":"FLORESTA - BOYACA"}
+,{"cdacodigo":"15293 ","cdadescri":"GACHANTIVA - BOYACA"}
+,{"cdacodigo":"15299 ","cdadescri":"GARAGOA - BOYACA"}
+,{"cdacodigo":"15322 ","cdadescri":"GUATEQUE - BOYACA"}
+,{"cdacodigo":"15325 ","cdadescri":"GUAYATA - BOYACA"}
+,{"cdacodigo":"15332 ","cdadescri":"GUICAN - BOYACA"}
+,{"cdacodigo":"15362 ","cdadescri":"IZA - BOYACA"}
+,{"cdacodigo":"15367 ","cdadescri":"JENESANO - BOYACA"}
+,{"cdacodigo":"15368 ","cdadescri":"JERICO - BOYACA"}
+,{"cdacodigo":"15377 ","cdadescri":"LABRANZAGRANDE - BOYACA"}
+,{"cdacodigo":"15380 ","cdadescri":"LA CAPILLA - BOYACA"}
+,{"cdacodigo":"15401 ","cdadescri":"LA VICTORIA - BOYACA"}
+,{"cdacodigo":"15403 ","cdadescri":"LA UVITA - BOYACA"}
+,{"cdacodigo":"15407 ","cdadescri":"VILLA DE LEYVA - BOYACA"}
+,{"cdacodigo":"15425 ","cdadescri":"MACANAL - BOYACA"}
+,{"cdacodigo":"15442 ","cdadescri":"MARIPI - BOYACA"}
+,{"cdacodigo":"15522 ","cdadescri":"PANQUEBA - BOYACA"}
+,{"cdacodigo":"91669 ","cdadescri":"PUERTO SANTANDER - AMAZON"}
+,{"cdacodigo":"91798 ","cdadescri":"TARAPACA - AMAZON"}
+,{"cdacodigo":"94001 ","cdadescri":"INIRIDA - GUAINI"}
+,{"cdacodigo":"94343 ","cdadescri":"BARRANCO MINAS - GUAINI"}
+,{"cdacodigo":"94663 ","cdadescri":"MAPIRIPANA - GUAINI"}
+,{"cdacodigo":"94883 ","cdadescri":"SAN FELIPE - GUAINI"}
+,{"cdacodigo":"15455 ","cdadescri":"MIRAFLORES - BOYACA"}
+,{"cdacodigo":"15464 ","cdadescri":"MONGUA - BOYACA"}
+,{"cdacodigo":"15466 ","cdadescri":"MONGUI - BOYACA"}
+,{"cdacodigo":"15469 ","cdadescri":"MONIQUIRA - BOYACA"}
+,{"cdacodigo":"15476 ","cdadescri":"MOTAVITA - BOYACA"}
+,{"cdacodigo":"15480 ","cdadescri":"MUZO - BOYACA"}
+,{"cdacodigo":"15491 ","cdadescri":"NOBSA - BOYACA"}
+,{"cdacodigo":"15494 ","cdadescri":"NUEVO COLON - BOYACA"}
+,{"cdacodigo":"15500 ","cdadescri":"OICATA - BOYACA"}
+,{"cdacodigo":"15507 ","cdadescri":"OTANCHE - BOYACA"}
+,{"cdacodigo":"15511 ","cdadescri":"PACHAVITA - BOYACA"}
+,{"cdacodigo":"15514 ","cdadescri":"PAEZ - BOYACA"}
+,{"cdacodigo":"15516 ","cdadescri":"PAIPA - BOYACA"}
+,{"cdacodigo":"15518 ","cdadescri":"PAJARITO - BOYACA"}
+,{"cdacodigo":"15531 ","cdadescri":"PAUNA - BOYACA"}
+,{"cdacodigo":"15533 ","cdadescri":"PAYA - BOYACA"}
+,{"cdacodigo":"15537 ","cdadescri":"PAZ DE RIO - BOYACA"}
+,{"cdacodigo":"15542 ","cdadescri":"PESCA - BOYACA"}
+,{"cdacodigo":"15550 ","cdadescri":"PISBA - BOYACA"}
+,{"cdacodigo":"15572 ","cdadescri":"PUERTO BOYACA - BOYACA"}
+,{"cdacodigo":"15580 ","cdadescri":"QUIPAMA - BOYACA"}
+,{"cdacodigo":"15600 ","cdadescri":"RAQUIRA - BOYACA"}
+,{"cdacodigo":"15621 ","cdadescri":"RONDON - BOYACA"}
+,{"cdacodigo":"15632 ","cdadescri":"SABOYA - BOYACA"}
+,{"cdacodigo":"15638 ","cdadescri":"SACHICA - BOYACA"}
+,{"cdacodigo":"15646 ","cdadescri":"SAMACA - BOYACA"}
+,{"cdacodigo":"15664 ","cdadescri":"SAN JOSE DEPARE - BOYACA"}
+,{"cdacodigo":"15667 ","cdadescri":"SAN LUIS DEGACENO - BOYACA"}
+,{"cdacodigo":"15673 ","cdadescri":"SAN MATEO - BOYACA"}
+,{"cdacodigo":"15676 ","cdadescri":"SAN MIGUELDE SEMA - BOYACA"}
+,{"cdacodigo":"15681 ","cdadescri":"SAN PABLO DE BORBUR - BOYACA"}
+,{"cdacodigo":"76400 ","cdadescri":"LA UNION - VALLE"}
+,{"cdacodigo":"76403 ","cdadescri":"LA VICTORIA - VALLE"}
+,{"cdacodigo":"76497 ","cdadescri":"OBANDO - VALLE"}
+,{"cdacodigo":"76520 ","cdadescri":"PALMIRA - VALLE"}
+,{"cdacodigo":"76563 ","cdadescri":"PRADERA - VALLE"}
+,{"cdacodigo":"76606 ","cdadescri":"RESTREPO - VALLE"}
+,{"cdacodigo":"76616 ","cdadescri":"RIOFRIO - VALLE"}
+,{"cdacodigo":"76622 ","cdadescri":"ROLDANILLO - VALLE"}
+,{"cdacodigo":"76670 ","cdadescri":"SAN PEDRO - VALLE"}
+,{"cdacodigo":"76736 ","cdadescri":"SEVILLA - VALLE"}
+,{"cdacodigo":"76823 ","cdadescri":"TORO - VALLE"}
+,{"cdacodigo":"76828 ","cdadescri":"TRUJILLO - VALLE"}
+,{"cdacodigo":"76834 ","cdadescri":"TULUA - VALLE"}
+,{"cdacodigo":"76845 ","cdadescri":"ULLOA - VALLE"}
+,{"cdacodigo":"76863 ","cdadescri":"VERSALLES - VALLE"}
+,{"cdacodigo":"76869 ","cdadescri":"VIJES - VALLE"}
+,{"cdacodigo":"76890 ","cdadescri":"YOTOCO - VALLE"}
+,{"cdacodigo":"76892 ","cdadescri":"YUMBO - VALLE"}
+,{"cdacodigo":"76895 ","cdadescri":"ZARZAL - VALLE"}
+,{"cdacodigo":"81001 ","cdadescri":"ARAUCA - ARAUCA"}
+,{"cdacodigo":"81065 ","cdadescri":"ARAUQUITA - ARAUCA"}
+,{"cdacodigo":"81220 ","cdadescri":"CRAVO NORTE - ARAUCA"}
+,{"cdacodigo":"81591 ","cdadescri":"PUERTO RONDON - ARAUCA"}
+,{"cdacodigo":"81736 ","cdadescri":"SARAVENA - ARAUCA"}
+,{"cdacodigo":"81794 ","cdadescri":"TAME - ARAUCA"}
+,{"cdacodigo":"85010 ","cdadescri":"AGUAZUL - CASANA"}
+,{"cdacodigo":"85015 ","cdadescri":"CHAMEZA - CASANA"}
+,{"cdacodigo":"85125 ","cdadescri":"HATO COROZAL - CASANA"}
+,{"cdacodigo":"85136 ","cdadescri":"LA SALINA - CASANA"}
+,{"cdacodigo":"85139 ","cdadescri":"MANI - CASANA"}
+,{"cdacodigo":"85162 ","cdadescri":"MONTERREY - CASANA"}
+,{"cdacodigo":"85225 ","cdadescri":"NUNCHIA - CASANA"}
+,{"cdacodigo":"85230 ","cdadescri":"OROCUE - CASANA"}
+,{"cdacodigo":"85250 ","cdadescri":"PAZ DE ARIPORO - CASANA"}
+,{"cdacodigo":"85263 ","cdadescri":"PORE - CASANA"}
+,{"cdacodigo":"85279 ","cdadescri":"RECETOR - CASANA"}
+,{"cdacodigo":"85300 ","cdadescri":"SABANALARGA - CASANA"}
+,{"cdacodigo":"85315 ","cdadescri":"SACAMA - CASANA"}
+,{"cdacodigo":"85325 ","cdadescri":"SAN LUIS DEPALENQUE - CASANA"}
+,{"cdacodigo":"85400 ","cdadescri":"TAMARA - CASANA"}
+,{"cdacodigo":"85410 ","cdadescri":"TAURAMENA - CASANA"}
+,{"cdacodigo":"85430 ","cdadescri":"TRINIDAD - CASANA"}
+,{"cdacodigo":"85440 ","cdadescri":"VILLANUEVA - CASANA"}
+,{"cdacodigo":"86001 ","cdadescri":"MOCOA - PUTUMA"}
+,{"cdacodigo":"86219 ","cdadescri":"COLON - PUTUMA"}
+,{"cdacodigo":"86320 ","cdadescri":"ORITO - PUTUMA"}
+,{"cdacodigo":"86568 ","cdadescri":"PUERTO ASIS - PUTUMA"}
+,{"cdacodigo":"86569 ","cdadescri":"PUERTO CAICEDO - PUTUMA"}
+,{"cdacodigo":"86571 ","cdadescri":"PUERTO GUZMAN - PUTUMA"}
+,{"cdacodigo":"86573 ","cdadescri":"LEGUIZAMO - PUTUMA"}
+,{"cdacodigo":"86749 ","cdadescri":"SIBUNDOY - PUTUMA"}
+,{"cdacodigo":"86755 ","cdadescri":"SAN FRANCISCO - PUTUMA"}
+,{"cdacodigo":"86757 ","cdadescri":"SAN MIGUEL - PUTUMA"}
+,{"cdacodigo":"86760 ","cdadescri":"SANTIAGO - PUTUMA"}
+,{"cdacodigo":"86885 ","cdadescri":"VILLAGARZON - PUTUMA"}
+,{"cdacodigo":"88564 ","cdadescri":"PROVIDENCIA - ARCHIP"}
+,{"cdacodigo":"91001 ","cdadescri":"LETICIA - AMAZON"}
+,{"cdacodigo":"91263 ","cdadescri":"EL ENCANTO - AMAZON"}
+,{"cdacodigo":"91405 ","cdadescri":"LA CHORRERA - AMAZON"}
+,{"cdacodigo":"91407 ","cdadescri":"LA PEDRERA - AMAZON"}
+,{"cdacodigo":"91430 ","cdadescri":"LA VICTORIA - AMAZON"}
+,{"cdacodigo":"91460 ","cdadescri":"MIRITI - PARANA - AMAZON"}
+,{"cdacodigo":"91530 ","cdadescri":"PUERTO ALEGRIA - AMAZON"}
+,{"cdacodigo":"91536 ","cdadescri":"PUERTO ARICA - AMAZON"}
+,{"cdacodigo":"91540 ","cdadescri":"PUERTO NARINO - AMAZON"}
+,{"cdacodigo":"5360  ","cdadescri":"ITAGUI - ANTIOQ"}
+,{"cdacodigo":"5361  ","cdadescri":"ITUANGO - ANTIOQ"}
+,{"cdacodigo":"5364  ","cdadescri":"JARDIN - ANTIOQ"}
+,{"cdacodigo":"5368  ","cdadescri":"JERICO - ANTIOQ"}
+,{"cdacodigo":"5380  ","cdadescri":"LA ESTRELLA - ANTIOQ"}
+,{"cdacodigo":"5390  ","cdadescri":"LA PINTADA - ANTIOQ"}
+,{"cdacodigo":"5400  ","cdadescri":"LA UNION - ANTIOQ"}
+,{"cdacodigo":"5411  ","cdadescri":"LIBORINA - ANTIOQ"}
+,{"cdacodigo":"5425  ","cdadescri":"MACEO - ANTIOQ"}
+,{"cdacodigo":"5440  ","cdadescri":"MARINILLA - ANTIOQ"}
+,{"cdacodigo":"5467  ","cdadescri":"MONTEBELLO - ANTIOQ"}
+,{"cdacodigo":"5475  ","cdadescri":"MURINDO - ANTIOQ"}
+,{"cdacodigo":"5480  ","cdadescri":"MUTATA - ANTIOQ"}
+,{"cdacodigo":"5483  ","cdadescri":"NARINO - ANTIOQ"}
+,{"cdacodigo":"5490  ","cdadescri":"NECOCLI - ANTIOQ"}
+,{"cdacodigo":"5495  ","cdadescri":"NECHI - ANTIOQ"}
+,{"cdacodigo":"5501  ","cdadescri":"OLAYA - ANTIOQ"}
+,{"cdacodigo":"5541  ","cdadescri":"PENOL - ANTIOQ"}
+,{"cdacodigo":"5543  ","cdadescri":"PEQUE - ANTIOQ"}
+,{"cdacodigo":"5576  ","cdadescri":"PUEBLORRICO - ANTIOQ"}
+,{"cdacodigo":"5579  ","cdadescri":"PUERTO BERRIO - ANTIOQ"}
+,{"cdacodigo":"5585  ","cdadescri":"LA MAGDALENA - ANTIOQ"}
+,{"cdacodigo":"5591  ","cdadescri":"PUERTO TRIUNFO - ANTIOQ"}
+,{"cdacodigo":"5607  ","cdadescri":"RETIRO - ANTIOQ"}
+,{"cdacodigo":"5615  ","cdadescri":"RIONEGRO - ANTIOQ"}
+,{"cdacodigo":"5628  ","cdadescri":"SABANALARGA - ANTIOQ"}
+,{"cdacodigo":"5631  ","cdadescri":"SABANETA - ANTIOQ"}
+,{"cdacodigo":"5642  ","cdadescri":"SALGAR - ANTIOQ"}
+,{"cdacodigo":"5647  ","cdadescri":"SAN ANDRES DE CUERQUI - ANTIOQ"}
+,{"cdacodigo":"5649  ","cdadescri":"SAN CARLOS - ANTIOQ"}
+,{"cdacodigo":"5652  ","cdadescri":"SAN FRANCISCO - ANTIOQ"}
+,{"cdacodigo":"5656  ","cdadescri":"SAN JERONIMO - ANTIOQ"}
+,{"cdacodigo":"5658  ","cdadescri":"SAN JOSE DELA MONTA - ANTIOQ"}
+,{"cdacodigo":"5659  ","cdadescri":"SAN JUAN DEURABA - ANTIOQ"}
+,{"cdacodigo":"5660  ","cdadescri":"SAN LUIS - ANTIOQ"}
+,{"cdacodigo":"5664  ","cdadescri":"SAN PEDRO - ANTIOQ"}
+,{"cdacodigo":"5665  ","cdadescri":"SAN PEDRO DE URABA - ANTIOQ"}
+,{"cdacodigo":"5667  ","cdadescri":"SAN RAFAEL - ANTIOQ"}
+,{"cdacodigo":"5670  ","cdadescri":"SAN ROQUE - ANTIOQ"}
+,{"cdacodigo":"5674  ","cdadescri":"SAN VICENTE - ANTIOQ"}
+,{"cdacodigo":"5679  ","cdadescri":"SANTA BARBARA - ANTIOQ"}
+,{"cdacodigo":"5686  ","cdadescri":"SANTA ROSADE OSOS - ANTIOQ"}
+,{"cdacodigo":"5690  ","cdadescri":"SANTO DOMINGO - ANTIOQ"}
+,{"cdacodigo":"5697  ","cdadescri":"EL SANTUARIO - ANTIOQ"}
+,{"cdacodigo":"5756  ","cdadescri":"SONSON - ANTIOQ"}
+,{"cdacodigo":"5761  ","cdadescri":"SOPETRAN - ANTIOQ"}
+,{"cdacodigo":"5789  ","cdadescri":"TAMESIS - ANTIOQ"}
+,{"cdacodigo":"5790  ","cdadescri":"TARAZA - ANTIOQ"}
+,{"cdacodigo":"5792  ","cdadescri":"TARSO - ANTIOQ"}
+,{"cdacodigo":"5809  ","cdadescri":"TITIRIBI - ANTIOQ"}
+,{"cdacodigo":"5819  ","cdadescri":"TOLEDO - ANTIOQ"}
+,{"cdacodigo":"5837  ","cdadescri":"TURBO - ANTIOQ"}
+,{"cdacodigo":"5842  ","cdadescri":"URAMITA - ANTIOQ"}
+,{"cdacodigo":"5001  ","cdadescri":"MEDELLIN - ANTIOQ"}
+,{"cdacodigo":"5021  ","cdadescri":"ALEJANDRIA - ANTIOQ"}
+,{"cdacodigo":"5030  ","cdadescri":"AMAGA - ANTIOQ"}
+,{"cdacodigo":"5031  ","cdadescri":"AMALFI - ANTIOQ"}
+,{"cdacodigo":"5034  ","cdadescri":"ANDES - ANTIOQ"}
+,{"cdacodigo":"5036  ","cdadescri":"ANGELOPOLIS - ANTIOQ"}
+,{"cdacodigo":"5038  ","cdadescri":"ANGOSTURA - ANTIOQ"}
+,{"cdacodigo":"5040  ","cdadescri":"ANORI - ANTIOQ"}
+,{"cdacodigo":"5042  ","cdadescri":"SANTAFE DEANTIOQUIA - ANTIOQ"}
+,{"cdacodigo":"5044  ","cdadescri":"ANZA - ANTIOQ"}
+,{"cdacodigo":"5045  ","cdadescri":"APARTADO - ANTIOQ"}
+,{"cdacodigo":"5051  ","cdadescri":"ARBOLETES - ANTIOQ"}
+,{"cdacodigo":"5055  ","cdadescri":"ARGELIA - ANTIOQ"}
+,{"cdacodigo":"5059  ","cdadescri":"ARMENIA - ANTIOQ"}
+,{"cdacodigo":"5079  ","cdadescri":"BARBOSA - ANTIOQ"}
+,{"cdacodigo":"5086  ","cdadescri":"BELMIRA - ANTIOQ"}
+,{"cdacodigo":"5088  ","cdadescri":"BELLO - ANTIOQ"}
+,{"cdacodigo":"5091  ","cdadescri":"BETANIA - ANTIOQ"}
+,{"cdacodigo":"5101  ","cdadescri":"CIUDAD BOLIVAR - ANTIOQ"}
+,{"cdacodigo":"5107  ","cdadescri":"BRICENO - ANTIOQ"}
+,{"cdacodigo":"5113  ","cdadescri":"BURITICA - ANTIOQ"}
+,{"cdacodigo":"5120  ","cdadescri":"CACERES - ANTIOQ"}
+,{"cdacodigo":"5125  ","cdadescri":"CAICEDO - ANTIOQ"}
+,{"cdacodigo":"5129  ","cdadescri":"CALDAS - ANTIOQ"}
+,{"cdacodigo":"5134  ","cdadescri":"CAMPAMENTO - ANTIOQ"}
+,{"cdacodigo":"5138  ","cdadescri":"CANASGORDAS - ANTIOQ"}
+,{"cdacodigo":"5142  ","cdadescri":"CARACOLI - ANTIOQ"}
+,{"cdacodigo":"5847  ","cdadescri":"URRAO - ANTIOQ"}
+,{"cdacodigo":"5854  ","cdadescri":"VALDIVIA - ANTIOQ"}
+,{"cdacodigo":"5856  ","cdadescri":"VALPARAISO - ANTIOQ"}
+,{"cdacodigo":"5858  ","cdadescri":"VEGACHI - ANTIOQ"}
+,{"cdacodigo":"5861  ","cdadescri":"VENECIA - ANTIOQ"}
+,{"cdacodigo":"5885  ","cdadescri":"YALI - ANTIOQ"}
+,{"cdacodigo":"5887  ","cdadescri":"YARUMAL - ANTIOQ"}
+,{"cdacodigo":"5890  ","cdadescri":"YOLOMBO - ANTIOQ"}
+,{"cdacodigo":"15686 ","cdadescri":"SANTANA - BOYACA"}
+,{"cdacodigo":"15690 ","cdadescri":"SANTA MARIA - BOYACA"}
+,{"cdacodigo":"15693 ","cdadescri":"SANTA ROSADE VITERB - BOYACA"}
+,{"cdacodigo":"15696 ","cdadescri":"SANTA SOFIA - BOYACA"}
+,{"cdacodigo":"15720 ","cdadescri":"SATIVANORTE - BOYACA"}
+,{"cdacodigo":"15723 ","cdadescri":"SATIVASUR - BOYACA"}
+,{"cdacodigo":"15740 ","cdadescri":"SIACHOQUE - BOYACA"}
+,{"cdacodigo":"15753 ","cdadescri":"SOATA - BOYACA"}
+,{"cdacodigo":"15755 ","cdadescri":"SOCOTA - BOYACA"}
+,{"cdacodigo":"15757 ","cdadescri":"SOCHA - BOYACA"}
+,{"cdacodigo":"15759 ","cdadescri":"SOGAMOSO - BOYACA"}
+,{"cdacodigo":"15761 ","cdadescri":"SOMONDOCO - BOYACA"}
+,{"cdacodigo":"15762 ","cdadescri":"SORA - BOYACA"}
+,{"cdacodigo":"15764 ","cdadescri":"SORACA - BOYACA"}
+,{"cdacodigo":"15774 ","cdadescri":"SUSACON - BOYACA"}
+,{"cdacodigo":"15776 ","cdadescri":"SUTAMARCHAN - BOYACA"}
+,{"cdacodigo":"15778 ","cdadescri":"SUTATENZA - BOYACA"}
+,{"cdacodigo":"15790 ","cdadescri":"TASCO - BOYACA"}
+,{"cdacodigo":"15798 ","cdadescri":"TENZA - BOYACA"}
+,{"cdacodigo":"15804 ","cdadescri":"TIBANA - BOYACA"}
+,{"cdacodigo":"15806 ","cdadescri":"TIBASOSA - BOYACA"}
+,{"cdacodigo":"15808 ","cdadescri":"TINJACA - BOYACA"}
+,{"cdacodigo":"15810 ","cdadescri":"TIPACOQUE - BOYACA"}
+,{"cdacodigo":"15814 ","cdadescri":"TOCA - BOYACA"}
+,{"cdacodigo":"15816 ","cdadescri":"TOGUI - BOYACA"}
+,{"cdacodigo":"15822 ","cdadescri":"TOTA - BOYACA"}
+,{"cdacodigo":"15832 ","cdadescri":"TUNUNGUA - BOYACA"}
+,{"cdacodigo":"15835 ","cdadescri":"TURMEQUE - BOYACA"}
+,{"cdacodigo":"15837 ","cdadescri":"TUTA - BOYACA"}
+,{"cdacodigo":"15839 ","cdadescri":"TUTAZA - BOYACA"}
+,{"cdacodigo":"15842 ","cdadescri":"UMBITA - BOYACA"}
+,{"cdacodigo":"15861 ","cdadescri":"VENTAQUEMADA - BOYACA"}
+,{"cdacodigo":"15879 ","cdadescri":"VIRACACHA - BOYACA"}
+,{"cdacodigo":"15897 ","cdadescri":"ZETAQUIRA - BOYACA"}
+,{"cdacodigo":"17001 ","cdadescri":"MANIZALES - CALDAS"}
+,{"cdacodigo":"17013 ","cdadescri":"AGUADAS. - CALDAS"}
+,{"cdacodigo":"17042 ","cdadescri":"ANSERMA - CALDAS"}
+,{"cdacodigo":"17050 ","cdadescri":"ARANZAZU - CALDAS"}
+,{"cdacodigo":"17088 ","cdadescri":"BELALCAZAR - CALDAS"}
+,{"cdacodigo":"17174 ","cdadescri":"CHINCHINA - CALDAS"}
+,{"cdacodigo":"17272 ","cdadescri":"FILADELFIA - CALDAS"}
+,{"cdacodigo":"17380 ","cdadescri":"LA DORADA - CALDAS"}
+,{"cdacodigo":"17388 ","cdadescri":"LA MERCED - CALDAS"}
+,{"cdacodigo":"17433 ","cdadescri":"MANZANARES - CALDAS"}
+,{"cdacodigo":"17442 ","cdadescri":"MARMATO - CALDAS"}
+,{"cdacodigo":"17444 ","cdadescri":"MARQUETALIA - CALDAS"}
+,{"cdacodigo":"66001 ","cdadescri":"PEREIRA - RISARA"}
+,{"cdacodigo":"5347  ","cdadescri":"HELICONIA - ANTIOQ"}
+,{"cdacodigo":"5353  ","cdadescri":"HISPANIA - ANTIOQ"}
+,{"cdacodigo":"8675  ","cdadescri":"SANTA LUCIA - ATLANT"}
+,{"cdacodigo":"8685  ","cdadescri":"SANTO TOMAS - ATLANT"}
+,{"cdacodigo":"8758  ","cdadescri":"SOLEDAD - ATLANT"}
+,{"cdacodigo":"8770  ","cdadescri":"SUAN - ATLANT"}
+,{"cdacodigo":"8832  ","cdadescri":"TUBARA - ATLANT"}
+,{"cdacodigo":"8849  ","cdadescri":"USIACURI - ATLANT"}
+,{"cdacodigo":"11001 ","cdadescri":"BOGOTA - BOGOTA"}
+,{"cdacodigo":"13006 ","cdadescri":"ACHI - BOLIVA"}
+,{"cdacodigo":"13030 ","cdadescri":"ALTOS DEL ROSARIO - BOLIVA"}
+,{"cdacodigo":"13042 ","cdadescri":"ARENAL - BOLIVA"}
+,{"cdacodigo":"13052 ","cdadescri":"ARJONA - BOLIVA"}
+,{"cdacodigo":"13062 ","cdadescri":"ARROYOHONDO - BOLIVA"}
+,{"cdacodigo":"13074 ","cdadescri":"BARRANCO DELOBA - BOLIVA"}
+,{"cdacodigo":"13140 ","cdadescri":"CALAMAR - BOLIVA"}
+,{"cdacodigo":"13160 ","cdadescri":"CANTAGALLO - BOLIVA"}
+,{"cdacodigo":"13188 ","cdadescri":"CICUCO - BOLIVA"}
+,{"cdacodigo":"13212 ","cdadescri":"CORDOBA - BOLIVA"}
+,{"cdacodigo":"13222 ","cdadescri":"CLEMENCIA - BOLIVA"}
+,{"cdacodigo":"13244 ","cdadescri":"EL CARMEN DE BOLIVAR - BOLIVA"}
+,{"cdacodigo":"13248 ","cdadescri":"EL GUAMO - BOLIVA"}
+,{"cdacodigo":"13268 ","cdadescri":"EL PENON - BOLIVA"}
+,{"cdacodigo":"13300 ","cdadescri":"HATILLO DELOBA - BOLIVA"}
+,{"cdacodigo":"13433 ","cdadescri":"MAHATES - BOLIVA"}
+,{"cdacodigo":"13440 ","cdadescri":"MARGARITA - BOLIVA"}
+,{"cdacodigo":"13442 ","cdadescri":"MARIA LA BAJA - BOLIVA"}
+,{"cdacodigo":"13458 ","cdadescri":"MONTECRISTO - BOLIVA"}
+,{"cdacodigo":"13468 ","cdadescri":"MOMPOS - BOLIVA"}
+,{"cdacodigo":"13473 ","cdadescri":"MORALES - BOLIVA"}
+,{"cdacodigo":"13549 ","cdadescri":"PINILLOS - BOLIVA"}
+,{"cdacodigo":"13580 ","cdadescri":"REGIDOR - BOLIVA"}
+,{"cdacodigo":"13600 ","cdadescri":"RIO VIEJO - BOLIVA"}
+,{"cdacodigo":"13620 ","cdadescri":"SAN CRISTOBAL - BOLIVA"}
+,{"cdacodigo":"13647 ","cdadescri":"SAN ESTANISLAO - BOLIVA"}
+,{"cdacodigo":"13650 ","cdadescri":"SAN FERNANDO - BOLIVA"}
+,{"cdacodigo":"13654 ","cdadescri":"SAN JACINTO - BOLIVA"}
+,{"cdacodigo":"13655 ","cdadescri":"SAN JACINTODEL CAUC - BOLIVA"}
+,{"cdacodigo":"13657 ","cdadescri":"SAN JUAN NEPOMUCENO - BOLIVA"}
+,{"cdacodigo":"13667 ","cdadescri":"SAN MARTINDE LOBA - BOLIVA"}
+,{"cdacodigo":"13670 ","cdadescri":"SAN PABLO DE BORBUR - BOLIVA"}
+,{"cdacodigo":"13673 ","cdadescri":"SANTA CATALINA - BOLIVA"}
+,{"cdacodigo":"13683 ","cdadescri":"SANTA ROSA - BOLIVA"}
+,{"cdacodigo":"13688 ","cdadescri":"SANTA ROSADEL SUR - BOLIVA"}
+,{"cdacodigo":"13744 ","cdadescri":"SIMITI - BOLIVA"}
+,{"cdacodigo":"13760 ","cdadescri":"SOPLAVIENTO - BOLIVA"}
+,{"cdacodigo":"13780 ","cdadescri":"TALAIGUA NUEVO - BOLIVA"}
+,{"cdacodigo":"13810 ","cdadescri":"TIQUISIO - BOLIVA"}
+,{"cdacodigo":"13836 ","cdadescri":"TURBACO - BOLIVA"}
+,{"cdacodigo":"13838 ","cdadescri":"TURBANA - BOLIVA"}
+,{"cdacodigo":"13873 ","cdadescri":"VILLANUEVA - BOLIVA"}
+,{"cdacodigo":"13894 ","cdadescri":"ZAMBRANO - BOLIVA"}
+,{"cdacodigo":"15001 ","cdadescri":"TUNJA - BOYACA"}
+,{"cdacodigo":"15022 ","cdadescri":"ALMEIDA - BOYACA"}
+,{"cdacodigo":"15047 ","cdadescri":"AQUITANIA - BOYACA"}
+,{"cdacodigo":"15051 ","cdadescri":"ARCABUCO - BOYACA"}
+,{"cdacodigo":"15090 ","cdadescri":"BERBEO - BOYACA"}
+,{"cdacodigo":"15092 ","cdadescri":"BETEITIVA - BOYACA"}
+,{"cdacodigo":"15097 ","cdadescri":"BOAVITA - BOYACA"}
+,{"cdacodigo":"15104 ","cdadescri":"BOYACA - BOYACA"}
+,{"cdacodigo":"15106 ","cdadescri":"BRICENO - BOYACA"}
+,{"cdacodigo":"15109 ","cdadescri":"BUENAVISTA - BOYACA"}
+,{"cdacodigo":"15114 ","cdadescri":"BUSBANZA - BOYACA"}
+,{"cdacodigo":"15131 ","cdadescri":"CALDAS - BOYACA"}
+,{"cdacodigo":"15135 ","cdadescri":"CAMPOHERMOSO - BOYACA"}
+,{"cdacodigo":"15162 ","cdadescri":"CERINZA - BOYACA"}
+,{"cdacodigo":"15172 ","cdadescri":"CHINAVITA - BOYACA"}
+,{"cdacodigo":"25793 ","cdadescri":"TAUSA - CUNDIN"}
+,{"cdacodigo":"25797 ","cdadescri":"TENA - CUNDIN"}
+,{"cdacodigo":"25799 ","cdadescri":"TENJO - CUNDIN"}
+,{"cdacodigo":"25805 ","cdadescri":"TIBACUY - CUNDIN"}
+,{"cdacodigo":"25807 ","cdadescri":"TIBIRITA - CUNDIN"}
+,{"cdacodigo":"25815 ","cdadescri":"TOCAIMA - CUNDIN"}
+,{"cdacodigo":"25817 ","cdadescri":"TOCANCIPA - CUNDIN"}
+,{"cdacodigo":"25823 ","cdadescri":"TOPAIPI - CUNDIN"}
+,{"cdacodigo":"25839 ","cdadescri":"UBALA - CUNDIN"}
+,{"cdacodigo":"25841 ","cdadescri":"UBAQUE - CUNDIN"}
+,{"cdacodigo":"25843 ","cdadescri":"VILLA DE SAN DIEGO D - CUNDIN"}
+,{"cdacodigo":"25845 ","cdadescri":"UNE - CUNDIN"}
+,{"cdacodigo":"25851 ","cdadescri":"UTICA - CUNDIN"}
+,{"cdacodigo":"25862 ","cdadescri":"VERGARA - CUNDIN"}
+,{"cdacodigo":"25867 ","cdadescri":"VIANI - CUNDIN"}
+,{"cdacodigo":"25871 ","cdadescri":"VILLAGOMEZ - CUNDIN"}
+,{"cdacodigo":"25873 ","cdadescri":"VILLAPINZON - CUNDIN"}
+,{"cdacodigo":"25875 ","cdadescri":"VILLETA - CUNDIN"}
+,{"cdacodigo":"25878 ","cdadescri":"VIOTA - CUNDIN"}
+,{"cdacodigo":"25885 ","cdadescri":"YACOPI - CUNDIN"}
+,{"cdacodigo":"25898 ","cdadescri":"ZIPACON - CUNDIN"}
+,{"cdacodigo":"27001 ","cdadescri":"QUIBDO - CHOCO"}
+,{"cdacodigo":"27006 ","cdadescri":"ACANDI - CHOCO"}
+,{"cdacodigo":"27025 ","cdadescri":"ALTO BAUDO - CHOCO"}
+,{"cdacodigo":"27050 ","cdadescri":"ATRATO - CHOCO"}
+,{"cdacodigo":"27073 ","cdadescri":"BAGADO - CHOCO"}
+,{"cdacodigo":"27075 ","cdadescri":"BAHIA SOLANO - CHOCO"}
+,{"cdacodigo":"27077 ","cdadescri":"BAJO BAUDO - CHOCO"}
+,{"cdacodigo":"27086 ","cdadescri":"BELEN DE BAJIRA - CHOCO"}
+,{"cdacodigo":"27099 ","cdadescri":"BOJAYA - CHOCO"}
+,{"cdacodigo":"27135 ","cdadescri":"EL CANTON DEL SAN PA - CHOCO"}
+,{"cdacodigo":"27150 ","cdadescri":"CARMEN DELDARIEN - CHOCO"}
+,{"cdacodigo":"27160 ","cdadescri":"CERTEGUI - CHOCO"}
+,{"cdacodigo":"27205 ","cdadescri":"CONDOTO - CHOCO"}
+,{"cdacodigo":"27245 ","cdadescri":"EL CARMEN DE ATRATO - CHOCO"}
+,{"cdacodigo":"27250 ","cdadescri":"EL LITORALDEL SAN J - CHOCO"}
+,{"cdacodigo":"27361 ","cdadescri":"ISTMINA - CHOCO"}
+,{"cdacodigo":"41206 ","cdadescri":"COLOMBIA - HUILA"}
+,{"cdacodigo":"41244 ","cdadescri":"ELIAS - HUILA"}
+,{"cdacodigo":"27372 ","cdadescri":"JURADO - CHOCO"}
+,{"cdacodigo":"27413 ","cdadescri":"LLORO - CHOCO"}
+,{"cdacodigo":"27425 ","cdadescri":"MEDIO ATRATO - CHOCO"}
+,{"cdacodigo":"27430 ","cdadescri":"MEDIO BAUDO - CHOCO"}
+,{"cdacodigo":"27450 ","cdadescri":"MEDIO SAN JUAN - CHOCO"}
+,{"cdacodigo":"27491 ","cdadescri":"NOVITA - CHOCO"}
+,{"cdacodigo":"27495 ","cdadescri":"NUQUI - CHOCO"}
+,{"cdacodigo":"27580 ","cdadescri":"RIO IRO - CHOCO"}
+,{"cdacodigo":"27600 ","cdadescri":"RIO QUITO - CHOCO"}
+,{"cdacodigo":"27615 ","cdadescri":"RIOSUCIO - CHOCO"}
+,{"cdacodigo":"27660 ","cdadescri":"SAN JOSE DEL PALMAR - CHOCO"}
+,{"cdacodigo":"27745 ","cdadescri":"SIPI - CHOCO"}
+,{"cdacodigo":"27787 ","cdadescri":"TADO - CHOCO"}
+,{"cdacodigo":"27800 ","cdadescri":"UNGUIA - CHOCO"}
+,{"cdacodigo":"27810 ","cdadescri":"UNION PANAMERICANA - CHOCO"}
+,{"cdacodigo":"41001 ","cdadescri":"NEIVA - HUILA"}
+,{"cdacodigo":"41013 ","cdadescri":"AGRADO - HUILA"}
+,{"cdacodigo":"41016 ","cdadescri":"AIPE - HUILA"}
+,{"cdacodigo":"41020 ","cdadescri":"ALGECIRAS - HUILA"}
+,{"cdacodigo":"41026 ","cdadescri":"ALTAMIRA - HUILA"}
+,{"cdacodigo":"41078 ","cdadescri":"BARAYA - HUILA"}
+,{"cdacodigo":"41132 ","cdadescri":"CAMPOALEGRE - HUILA"}
+,{"cdacodigo":"41298 ","cdadescri":"GARZON - HUILA"}
+,{"cdacodigo":"41306 ","cdadescri":"GIGANTE - HUILA"}
+,{"cdacodigo":"41319 ","cdadescri":"GUADALUPE - HUILA"}
+,{"cdacodigo":"41349 ","cdadescri":"HOBO - HUILA"}
+,{"cdacodigo":"41357 ","cdadescri":"IQUIRA - HUILA"}
+,{"cdacodigo":"41359 ","cdadescri":"ISNOS - HUILA"}
+,{"cdacodigo":"41378 ","cdadescri":"LA ARGENTINA - HUILA"}
+,{"cdacodigo":"17446 ","cdadescri":"MARULANDA - CALDAS"}
+,{"cdacodigo":"17486 ","cdadescri":"NEIRA - CALDAS"}
+,{"cdacodigo":"17495 ","cdadescri":"NORCASIA - CALDAS"}
+,{"cdacodigo":"17513 ","cdadescri":"PACORA - CALDAS"}
+,{"cdacodigo":"17524 ","cdadescri":"PALESTINA - CALDAS"}
+,{"cdacodigo":"17541 ","cdadescri":"PENSILVANIA - CALDAS"}
+,{"cdacodigo":"17614 ","cdadescri":"RIOSUCIO - CALDAS"}
+,{"cdacodigo":"17616 ","cdadescri":"RISARALDA - CALDAS"}
+,{"cdacodigo":"17653 ","cdadescri":"SALAMINA - CALDAS"}
+,{"cdacodigo":"17662 ","cdadescri":"SAMANA - CALDAS"}
+,{"cdacodigo":"17665 ","cdadescri":"SAN JOSE - CALDAS"}
+,{"cdacodigo":"17867 ","cdadescri":"VICTORIA - CALDAS"}
+,{"cdacodigo":"17877 ","cdadescri":"VITERBO - CALDAS"}
+,{"cdacodigo":"18001 ","cdadescri":"FLORENCIA - CAQUET"}
+,{"cdacodigo":"18029 ","cdadescri":"ALBANIA - CAQUET"}
+,{"cdacodigo":"18094 ","cdadescri":"BELEN DE LOS ANDAQUI - CAQUET"}
+,{"cdacodigo":"18150 ","cdadescri":"CARTAGENA DEL CHAIRA - CAQUET"}
+,{"cdacodigo":"18205 ","cdadescri":"CURILLO - CAQUET"}
+,{"cdacodigo":"18247 ","cdadescri":"EL DONCELLO - CAQUET"}
+,{"cdacodigo":"18256 ","cdadescri":"EL PAUJIL - CAQUET"}
+,{"cdacodigo":"18410 ","cdadescri":"LA MONTANITA - CAQUET"}
+,{"cdacodigo":"18460 ","cdadescri":"MILAN - CAQUET"}
+,{"cdacodigo":"18479 ","cdadescri":"MORELIA - CAQUET"}
+,{"cdacodigo":"18592 ","cdadescri":"PUERTO RICO - CAQUET"}
+,{"cdacodigo":"18610 ","cdadescri":"SAN JOSE DEL FRAGUA - CAQUET"}
+,{"cdacodigo":"18753 ","cdadescri":"SAN VICENTEDEL CAGU - CAQUET"}
+,{"cdacodigo":"18756 ","cdadescri":"SOLANO - CAQUET"}
+,{"cdacodigo":"18785 ","cdadescri":"SOLITA - CAQUET"}
+,{"cdacodigo":"18860 ","cdadescri":"VALPARAISO - CAQUET"}
+,{"cdacodigo":"19532 ","cdadescri":"PATIA - CAUCA"}
+,{"cdacodigo":"19533 ","cdadescri":"PIAMONTE - CAUCA"}
+,{"cdacodigo":"19548 ","cdadescri":"PIENDAMO - CAUCA"}
+,{"cdacodigo":"19573 ","cdadescri":"PUERTO TEJADA - CAUCA"}
+,{"cdacodigo":"19585 ","cdadescri":"PURACE - CAUCA"}
+,{"cdacodigo":"19622 ","cdadescri":"ROSAS - CAUCA"}
+,{"cdacodigo":"19001 ","cdadescri":"POPAYAN - CAUCA"}
+,{"cdacodigo":"19022 ","cdadescri":"ALMAGUER - CAUCA"}
+,{"cdacodigo":"19050 ","cdadescri":"ARGELIA - CAUCA"}
+,{"cdacodigo":"19075 ","cdadescri":"BALBOA - CAUCA"}
+,{"cdacodigo":"19100 ","cdadescri":"BOLIVAR - CAUCA"}
+,{"cdacodigo":"19110 ","cdadescri":"BUENOS AIRES - CAUCA"}
+,{"cdacodigo":"19130 ","cdadescri":"CAJIBIO - CAUCA"}
+,{"cdacodigo":"19137 ","cdadescri":"CALDONO - CAUCA"}
+,{"cdacodigo":"19142 ","cdadescri":"CALOTO - CAUCA"}
+,{"cdacodigo":"19212 ","cdadescri":"CORINTO - CAUCA"}
+,{"cdacodigo":"19256 ","cdadescri":"EL TAMBO - CAUCA"}
+,{"cdacodigo":"19290 ","cdadescri":"FLORENCIA - CAUCA"}
+,{"cdacodigo":"19318 ","cdadescri":"GUAPI - CAUCA"}
+,{"cdacodigo":"19355 ","cdadescri":"INZA - CAUCA"}
+,{"cdacodigo":"19392 ","cdadescri":"LA SIERRA - CAUCA"}
+,{"cdacodigo":"19397 ","cdadescri":"LA VEGA - CAUCA"}
+,{"cdacodigo":"19450 ","cdadescri":"MERCADERES - CAUCA"}
+,{"cdacodigo":"19455 ","cdadescri":"MIRANDA - CAUCA"}
+,{"cdacodigo":"19473 ","cdadescri":"MORALES - CAUCA"}
+,{"cdacodigo":"19513 ","cdadescri":"PADILLA - CAUCA"}
+,{"cdacodigo":"19517 ","cdadescri":"PAEZ - CAUCA"}
+,{"cdacodigo":"19693 ","cdadescri":"SAN SEBASTIAN - CAUCA"}
+,{"cdacodigo":"19698 ","cdadescri":"SANTANDER DE QUILICH - CAUCA"}
+,{"cdacodigo":"19701 ","cdadescri":"SANTA ROSA - CAUCA"}
+,{"cdacodigo":"19743 ","cdadescri":"SILVIA - CAUCA"}
+,{"cdacodigo":"19760 ","cdadescri":"SOTARA - CAUCA"}
+,{"cdacodigo":"19780 ","cdadescri":"SUAREZ - CAUCA"}
+,{"cdacodigo":"19785 ","cdadescri":"SUCRE - CAUCA"}
+,{"cdacodigo":"19807 ","cdadescri":"TIMBIO - CAUCA"}
+,{"cdacodigo":"19809 ","cdadescri":"TIMBIQUI - CAUCA"}
+,{"cdacodigo":"19821 ","cdadescri":"TORIBIO - CAUCA"}
+,{"cdacodigo":"19824 ","cdadescri":"TOTORO - CAUCA"}
+,{"cdacodigo":"19845 ","cdadescri":"VILLA RICA - CAUCA"}
+,{"cdacodigo":"20001 ","cdadescri":"VALLEDUPAR - CESAR"}
+,{"cdacodigo":"20011 ","cdadescri":"AGUACHICA - CESAR"}
+,{"cdacodigo":"20013 ","cdadescri":"AGUSTIN CODAZZI - CESAR"}
+,{"cdacodigo":"20032 ","cdadescri":"ASTREA - CESAR"}
+,{"cdacodigo":"20045 ","cdadescri":"BECERRIL - CESAR"}
+,{"cdacodigo":"20175 ","cdadescri":"CHIMICHAGUA - CESAR"}
+,{"cdacodigo":"20178 ","cdadescri":"CHIRIGUANA - CESAR"}
+,{"cdacodigo":"20228 ","cdadescri":"CURUMANI - CESAR"}
+,{"cdacodigo":"20238 ","cdadescri":"EL COPEY - CESAR"}
+,{"cdacodigo":"20250 ","cdadescri":"EL PASO - CESAR"}
+,{"cdacodigo":"20295 ","cdadescri":"GAMARRA - CESAR"}
+,{"cdacodigo":"20310 ","cdadescri":"GONZALEZ - CESAR"}
+,{"cdacodigo":"20383 ","cdadescri":"LA GLORIA - CESAR"}
+,{"cdacodigo":"20400 ","cdadescri":"LA JAGUA DEIBIRICO - CESAR"}
+,{"cdacodigo":"20443 ","cdadescri":"MANAURE - CESAR"}
+,{"cdacodigo":"20517 ","cdadescri":"PAILITAS - CESAR"}
+,{"cdacodigo":"20550 ","cdadescri":"PELAYA - CESAR"}
+,{"cdacodigo":"20570 ","cdadescri":"PUEBLO BELLO - CESAR"}
+,{"cdacodigo":"20614 ","cdadescri":"RIO DE ORO - CESAR"}
+,{"cdacodigo":"20621 ","cdadescri":"LA PAZ - CESAR"}
+,{"cdacodigo":"20710 ","cdadescri":"SAN ALBERTO - CESAR"}
+,{"cdacodigo":"20750 ","cdadescri":"SAN DIEGO - CESAR"}
+,{"cdacodigo":"20770 ","cdadescri":"SAN MARTIN - CESAR"}
+,{"cdacodigo":"20787 ","cdadescri":"TAMALAMEQUE - CESAR"}
+,{"cdacodigo":"23001 ","cdadescri":"MONTERIA - CORDOB"}
+,{"cdacodigo":"23068 ","cdadescri":"AYAPEL - CORDOB"}
+,{"cdacodigo":"23079 ","cdadescri":"BUENAVISTA - CORDOB"}
+,{"cdacodigo":"23090 ","cdadescri":"CANALETE - CORDOB"}
+,{"cdacodigo":"23162 ","cdadescri":"CERETE - CORDOB"}
+,{"cdacodigo":"23168 ","cdadescri":"CHIMA - CORDOB"}
+,{"cdacodigo":"23182 ","cdadescri":"CHINU - CORDOB"}
+,{"cdacodigo":"23189 ","cdadescri":"CIENAGA DEORO - CORDOB"}
+,{"cdacodigo":"23300 ","cdadescri":"COTORRA - CORDOB"}
+,{"cdacodigo":"23350 ","cdadescri":"LA APARTADA - CORDOB"}
+,{"cdacodigo":"23417 ","cdadescri":"LORICA - CORDOB"}
+,{"cdacodigo":"23419 ","cdadescri":"LOS CORDOBAS - CORDOB"}
+,{"cdacodigo":"23464 ","cdadescri":"MOMIL - CORDOB"}
+,{"cdacodigo":"23500 ","cdadescri":"MONITOS - CORDOB"}
+,{"cdacodigo":"23555 ","cdadescri":"PLANETA RICA - CORDOB"}
+,{"cdacodigo":"23570 ","cdadescri":"PUEBLO NUEVO - CORDOB"}
+,{"cdacodigo":"23574 ","cdadescri":"PUERTO ESCONDIDO - CORDOB"}
+,{"cdacodigo":"23580 ","cdadescri":"PUERTO LIBERTADOR - CORDOB"}
+,{"cdacodigo":"23586 ","cdadescri":"PURISIMA - CORDOB"}
+,{"cdacodigo":"23660 ","cdadescri":"SAHAGUN - CORDOB"}
+,{"cdacodigo":"23670 ","cdadescri":"SAN ANDRESSOTAVENTO - CORDOB"}
+,{"cdacodigo":"23672 ","cdadescri":"SAN ANTERO - CORDOB"}
+,{"cdacodigo":"23675 ","cdadescri":"SAN BERNARDO DEL VIE - CORDOB"}
+,{"cdacodigo":"23678 ","cdadescri":"SAN CARLOS - CORDOB"}
+,{"cdacodigo":"23686 ","cdadescri":"SAN PELAYO - CORDOB"}
+,{"cdacodigo":"23807 ","cdadescri":"TIERRALTA - CORDOB"}
+,{"cdacodigo":"23855 ","cdadescri":"VALENCIA - CORDOB"}
+,{"cdacodigo":"25001 ","cdadescri":"AGUA DE DIOS - CUNDIN"}
+,{"cdacodigo":"25019 ","cdadescri":"ALBAN - CUNDIN"}
+,{"cdacodigo":"25035 ","cdadescri":"ANAPOIMA - CUNDIN"}
+,{"cdacodigo":"25040 ","cdadescri":"ANOLAIMA - CUNDIN"}
+,{"cdacodigo":"25053 ","cdadescri":"ARBELAEZ - CUNDIN"}
+,{"cdacodigo":"25086 ","cdadescri":"BELTRAN - CUNDIN"}
+,{"cdacodigo":"25095 ","cdadescri":"BITUIMA - CUNDIN"}
+,{"cdacodigo":"25099 ","cdadescri":"BOJACA - CUNDIN"}
+,{"cdacodigo":"25120 ","cdadescri":"CABRERA - CUNDIN"}
+,{"cdacodigo":"25123 ","cdadescri":"CACHIPAY - CUNDIN"}
+,{"cdacodigo":"25126 ","cdadescri":"CAJICA - CUNDIN"}
+,{"cdacodigo":"25148 ","cdadescri":"CAPARRAPI - CUNDIN"}
+,{"cdacodigo":"25151 ","cdadescri":"CAQUEZA - CUNDIN"}
+,{"cdacodigo":"5893  ","cdadescri":"YONDO - ANTIOQ"}
+,{"cdacodigo":"5895  ","cdadescri":"ZARAGOZA - ANTIOQ"}
+,{"cdacodigo":"8001  ","cdadescri":"BARRANQUILLA - ATLANT"}
+,{"cdacodigo":"8078  ","cdadescri":"BARANOA - ATLANT"}
+,{"cdacodigo":"73408 ","cdadescri":"LERIDA - TOLIMA"}
+,{"cdacodigo":"73411 ","cdadescri":"LIBANO - TOLIMA"}
+,{"cdacodigo":"73443 ","cdadescri":"MARIQUITA - TOLIMA"}
+,{"cdacodigo":"73449 ","cdadescri":"MELGAR - TOLIMA"}
+,{"cdacodigo":"73461 ","cdadescri":"MURILLO - TOLIMA"}
+,{"cdacodigo":"73483 ","cdadescri":"NATAGAIMA - TOLIMA"}
+,{"cdacodigo":"73504 ","cdadescri":"ORTEGA - TOLIMA"}
+,{"cdacodigo":"73520 ","cdadescri":"PALOCABILDO - TOLIMA"}
+,{"cdacodigo":"73547 ","cdadescri":"PIEDRAS - TOLIMA"}
+,{"cdacodigo":"73555 ","cdadescri":"PLANADAS - TOLIMA"}
+,{"cdacodigo":"73563 ","cdadescri":"PRADO - TOLIMA"}
+,{"cdacodigo":"73585 ","cdadescri":"PURIFICACION - TOLIMA"}
+,{"cdacodigo":"73616 ","cdadescri":"RIOBLANCO - TOLIMA"}
+,{"cdacodigo":"73622 ","cdadescri":"RONCESVALLES - TOLIMA"}
+,{"cdacodigo":"73624 ","cdadescri":"ROVIRA - TOLIMA"}
+,{"cdacodigo":"73671 ","cdadescri":"SALDANA - TOLIMA"}
+,{"cdacodigo":"73675 ","cdadescri":"SAN ANTONIO - TOLIMA"}
+,{"cdacodigo":"73678 ","cdadescri":"SAN LUIS - TOLIMA"}
+,{"cdacodigo":"73686 ","cdadescri":"SANTA ISABEL - TOLIMA"}
+,{"cdacodigo":"73770 ","cdadescri":"SUAREZ - TOLIMA"}
+,{"cdacodigo":"73854 ","cdadescri":"VALLE DE SAN JUAN - TOLIMA"}
+,{"cdacodigo":"73861 ","cdadescri":"VENADILLO - TOLIMA"}
+,{"cdacodigo":"73870 ","cdadescri":"VILLAHERMOSA - TOLIMA"}
+,{"cdacodigo":"73873 ","cdadescri":"VILLARRICA - TOLIMA"}
+,{"cdacodigo":"76001 ","cdadescri":"CALI - VALLE"}
+,{"cdacodigo":"76020 ","cdadescri":"ALCALA - VALLE"}
+,{"cdacodigo":"76036 ","cdadescri":"ANDALUCIA - VALLE"}
+,{"cdacodigo":"76041 ","cdadescri":"ANSERMANUEVO - VALLE"}
+,{"cdacodigo":"76054 ","cdadescri":"ARGELIA - VALLE"}
+,{"cdacodigo":"76100 ","cdadescri":"BOLIVAR - VALLE"}
+,{"cdacodigo":"76109 ","cdadescri":"BUENAVENTURA - VALLE"}
+,{"cdacodigo":"76111 ","cdadescri":"BUGA - VALLE"}
+,{"cdacodigo":"76113 ","cdadescri":"BUGALAGRANDE - VALLE"}
+,{"cdacodigo":"76122 ","cdadescri":"CAICEDONIA - VALLE"}
+,{"cdacodigo":"76126 ","cdadescri":"CALIMA - VALLE"}
+,{"cdacodigo":"76130 ","cdadescri":"CANDELARIA - VALLE"}
+,{"cdacodigo":"76147 ","cdadescri":"CARTAGO - VALLE"}
+,{"cdacodigo":"76233 ","cdadescri":"DAGUA - VALLE"}
+,{"cdacodigo":"76243 ","cdadescri":"EL AGUILA - VALLE"}
+,{"cdacodigo":"76246 ","cdadescri":"EL CAIRO - VALLE"}
+,{"cdacodigo":"76248 ","cdadescri":"EL CERRITO - VALLE"}
+,{"cdacodigo":"76250 ","cdadescri":"EL DOVIO - VALLE"}
+,{"cdacodigo":"76275 ","cdadescri":"FLORIDA - VALLE"}
+,{"cdacodigo":"76306 ","cdadescri":"GINEBRA - VALLE"}
+,{"cdacodigo":"76318 ","cdadescri":"GUACARI - VALLE"}
+,{"cdacodigo":"76364 ","cdadescri":"JAMUNDI - VALLE"}
+,{"cdacodigo":"76377 ","cdadescri":"LA CUMBRE - VALLE"}
+,{"cdacodigo":"80012 ","cdadescri":"SANTA VERONICA - ATLANT"}
+,{"cdacodigo":"AMAIME","cdadescri":"AMAIME - VALLE"}
+,{"cdacodigo":"15317 ","cdadescri":"GUACAMAYAS - BOYACA"}
+,{"cdacodigo":"15660 ","cdadescri":"SAN EDUARDO - BOYACA"}
+,{"cdacodigo":"85001 ","cdadescri":"YOPAL - CASANA"}
+,{"cdacodigo":"88001 ","cdadescri":"SAN ANDRES - ARCHIP"}
+,{"cdacodigo":"5604  ","cdadescri":"REMEDIOS - ANTIOQ"}
+,{"cdacodigo":"5004  ","cdadescri":"ABRIAQUI - ANTIOQ"}
+,{"cdacodigo":"5873  ","cdadescri":"VIGIA DEL FUERTE - ANTIOQ"}
+,{"cdacodigo":"17873 ","cdadescri":"VILLAMARIA - CALDAS"}
+,{"cdacodigo":"19418 ","cdadescri":"LOPEZ - CAUCA"}
+,{"cdacodigo":"8573  ","cdadescri":"PUERTO COLOMBIA - ATLANT"}
+,{"cdacodigo":"73236 ","cdadescri":"DOLORES - TOLIMA"}
+,{"cdacodigo":"25612 ","cdadescri":"RICAURTE - CUNDIN"}
+,{"cdacodigo":"44378 ","cdadescri":"HATONUEVO - LA GUA"}
+,{"cdacodigo":"52405 ","cdadescri":"LEIVA - NARINO"}
+,{"cdacodigo":"52885 ","cdadescri":"YACUANQUER - NARINO"}
+,{"cdacodigo":"54553 ","cdadescri":"PUERTO SANTANDER - NORTE"}
+,{"cdacodigo":"68001 ","cdadescri":"BUCARAMANGA - SANTAN"}
+,{"cdacodigo":"68276 ","cdadescri":"FLORIDABLANCA - SANTAN"}
+,{"cdacodigo":"13430 ","cdadescri":"MAGANGUE - BOLIVA"}
+,{"cdacodigo":"15087 ","cdadescri":"BELEN - BOYACA"}
+,{"cdacodigo":"15296 ","cdadescri":"GAMEZA - BOYACA"}
+,{"cdacodigo":"15599 ","cdadescri":"RAMIRIQUI - BOYACA"}
+,{"cdacodigo":"15763 ","cdadescri":"SOTAQUIRA - BOYACA"}
+,{"cdacodigo":"15820 ","cdadescri":"TOPAGA - BOYACA"}
+,{"cdacodigo":"17777 ","cdadescri":"SUPIA - CALDAS"}
+,{"cdacodigo":"19364 ","cdadescri":"JAMBALO - CAUCA"}
+,{"cdacodigo":"20060 ","cdadescri":"BOSCONIA - CESAR"}
+,{"cdacodigo":"23466 ","cdadescri":"MONTELIBANO - CORDOB"}
+,{"cdacodigo":"25245 ","cdadescri":"EL COLEGIO - CUNDIN"}
+,{"cdacodigo":"25436 ","cdadescri":"MANTA - CUNDIN"}
+,{"cdacodigo":"25772 ","cdadescri":"SUESCA - CUNDIN"}
+,{"cdacodigo":"25899 ","cdadescri":"ZIPAQUIRA - CUNDIN"}
+,{"cdacodigo":"41006 ","cdadescri":"ACEVEDO - HUILA"}
+,{"cdacodigo":"41807 ","cdadescri":"TIMANA - HUILA"}
+,{"cdacodigo":"47551 ","cdadescri":"PIVIJAY - MAGDAL"}
+,{"cdacodigo":"50568 ","cdadescri":"PUERTO GAITAN - META"}
+,{"cdacodigo":"5172  ","cdadescri":"CHIGORODO - ANTIOQ"}
+,{"cdacodigo":"52320 ","cdadescri":"GUAITARILLA - NARINO"}
+,{"cdacodigo":"5376  ","cdadescri":"LA CEJA - ANTIOQ"}
+,{"cdacodigo":"54480 ","cdadescri":"MUTISCUA - NORTE"}
+,{"cdacodigo":"5736  ","cdadescri":"SEGOVIA - ANTIOQ"}
+,{"cdacodigo":"66318 ","cdadescri":"GUATICA - RISARA"}
+,{"cdacodigo":"68235 ","cdadescri":"EL CARMEN DE CHUCURI - SANTAN"}
+,{"cdacodigo":"68444 ","cdadescri":"MATANZA - SANTAN"}
+,{"cdacodigo":"68867 ","cdadescri":"VETAS - SANTAN"}
+,{"cdacodigo":"73043 ","cdadescri":"ANZOATEGUI - TOLIMA"}
+,{"cdacodigo":"81300 ","cdadescri":"FORTUL - ARAUCA"}
+,{"cdacodigo":"8549  ","cdadescri":"PIOJO - ATLANT"}
+,{"cdacodigo":"86865 ","cdadescri":"VALLE DEL GUAMUEZ - PUTUMA"}
+,{"cdacodigo":"13001 ","cdadescri":"CARTAGENA - BOLIVA"}
+,{"cdacodigo":"15238 ","cdadescri":"DUITAMA - BOYACA"}
+,{"cdacodigo":"94884 ","cdadescri":"PUERTO COLOMBIA - GUAINI"}
+,{"cdacodigo":"94885 ","cdadescri":"LA GUADALUPE - GUAINI"}
+,{"cdacodigo":"94886 ","cdadescri":"CACAHUAL - GUAINI"}
+,{"cdacodigo":"94887 ","cdadescri":"PANA PANA - GUAINI"}
+,{"cdacodigo":"94888 ","cdadescri":"MORICHAL - GUAINI"}
+,{"cdacodigo":"95001 ","cdadescri":"SAN JOSE DEL GUAVIAR - GUAVIA"}
+,{"cdacodigo":"95015 ","cdadescri":"CALAMAR - GUAVIA"}
+,{"cdacodigo":"95025 ","cdadescri":"EL RETORNO - GUAVIA"}
+,{"cdacodigo":"95200 ","cdadescri":"MIRAFLORES - GUAVIA"}
+,{"cdacodigo":"97001 ","cdadescri":"MITU - VAUPES"}
+,{"cdacodigo":"97161 ","cdadescri":"CARURU - VAUPES"}
+,{"cdacodigo":"97511 ","cdadescri":"PACOA - VAUPES"}
+,{"cdacodigo":"97666 ","cdadescri":"TARAIRA - VAUPES"}
+,{"cdacodigo":"97777 ","cdadescri":"PAPUNAUA - VAUPES"}
+,{"cdacodigo":"97889 ","cdadescri":"YAVARATE - VAUPES"}
+,{"cdacodigo":"99001 ","cdadescri":"PUERTO CARRENO - VICHAD"}
+,{"cdacodigo":"99524 ","cdadescri":"LA PRIMAVERA - VICHAD"}
+,{"cdacodigo":"99624 ","cdadescri":"SANTA ROSALIA - VICHAD"}
+,{"cdacodigo":"99773 ","cdadescri":"CUMARIBO - VICHAD"}
+,{"cdacodigo":"9978  ","cdadescri":"CADASGORDAS - ANTIOQ"}
+,{"cdacodigo":"9979  ","cdadescri":"SANTA CECILIA - RISARA"}
+,{"cdacodigo":"9980  ","cdadescri":"ARMAS - CALDAS"}
+,{"cdacodigo":"7689  ","cdadescri":"YUMBO* - VALLE"}
+,{"cdacodigo":"25154 ","cdadescri":"CARMEN DE CARUPA - CUNDIN"}
+,{"cdacodigo":"25168 ","cdadescri":"CHAGUANI - CUNDIN"}
+,{"cdacodigo":"25175 ","cdadescri":"CHIA - CUNDIN"}
+,{"cdacodigo":"25178 ","cdadescri":"CHIPAQUE - CUNDIN"}
+,{"cdacodigo":"25181 ","cdadescri":"CHOACHI - CUNDIN"}
+,{"cdacodigo":"25183 ","cdadescri":"CHOCONTA - CUNDIN"}
+,{"cdacodigo":"25279 ","cdadescri":"FOMEQUE - CUNDIN"}
+,{"cdacodigo":"25281 ","cdadescri":"FOSCA - CUNDIN"}
+,{"cdacodigo":"25286 ","cdadescri":"FUNZA - CUNDIN"}
+,{"cdacodigo":"8137  ","cdadescri":"CAMPO DE LACRUZ - ATLANT"}
+,{"cdacodigo":"8141  ","cdadescri":"CANDELARIA - ATLANT"}
+,{"cdacodigo":"8296  ","cdadescri":"GALAPA - ATLANT"}
+,{"cdacodigo":"8372  ","cdadescri":"JUAN DE ACOSTA - ATLANT"}
+,{"cdacodigo":"8421  ","cdadescri":"LURUACO - ATLANT"}
+,{"cdacodigo":"8433  ","cdadescri":"MALAMBO - ATLANT"}
+,{"cdacodigo":"8436  ","cdadescri":"MANATI - ATLANT"}
+,{"cdacodigo":"8520  ","cdadescri":"PALMAR DE VARELA - ATLANT"}
+,{"cdacodigo":"8558  ","cdadescri":"POLONUEVO - ATLANT"}
+,{"cdacodigo":"8560  ","cdadescri":"PONEDERA - ATLANT"}
+,{"cdacodigo":"8606  ","cdadescri":"REPELON - ATLANT"}
+,{"cdacodigo":"8634  ","cdadescri":"SABANAGRANDE - ATLANT"}
+,{"cdacodigo":"8638  ","cdadescri":"SABANALARGA - ATLANT"}
+,{"cdacodigo":"5145  ","cdadescri":"CARAMANTA - ANTIOQ"}
+,{"cdacodigo":"5147  ","cdadescri":"CAREPA - ANTIOQ"}
+,{"cdacodigo":"5148  ","cdadescri":"EL CARMEN DE VIBORAL - ANTIOQ"}
+,{"cdacodigo":"5150  ","cdadescri":"CAROLINA - ANTIOQ"}
+,{"cdacodigo":"5154  ","cdadescri":"CAUCASIA - ANTIOQ"}
+,{"cdacodigo":"5190  ","cdadescri":"CISNEROS - ANTIOQ"}
+,{"cdacodigo":"5197  ","cdadescri":"COCORNA - ANTIOQ"}
+,{"cdacodigo":"5206  ","cdadescri":"CONCEPCION - ANTIOQ"}
+,{"cdacodigo":"5209  ","cdadescri":"CONCORDIA - ANTIOQ"}
+,{"cdacodigo":"5212  ","cdadescri":"COPACABANA - ANTIOQ"}
+,{"cdacodigo":"5234  ","cdadescri":"DABEIBA - ANTIOQ"}
+,{"cdacodigo":"5237  ","cdadescri":"DON MATIAS - ANTIOQ"}
+,{"cdacodigo":"5240  ","cdadescri":"EBEJICO - ANTIOQ"}
+,{"cdacodigo":"5250  ","cdadescri":"EL BAGRE - ANTIOQ"}
+,{"cdacodigo":"5264  ","cdadescri":"ENTRERRIOS - ANTIOQ"}
+,{"cdacodigo":"5266  ","cdadescri":"ENVIGADO - ANTIOQ"}
+,{"cdacodigo":"5282  ","cdadescri":"FREDONIA - ANTIOQ"}
+,{"cdacodigo":"5284  ","cdadescri":"FRONTINO - ANTIOQ"}
+,{"cdacodigo":"5306  ","cdadescri":"GIRALDO - ANTIOQ"}
+,{"cdacodigo":"5308  ","cdadescri":"GIRARDOTA - ANTIOQ"}
+,{"cdacodigo":"5310  ","cdadescri":"GOMEZ PLATA - ANTIOQ"}
+,{"cdacodigo":"5313  ","cdadescri":"GRANADA - ANTIOQ"}
+,{"cdacodigo":"5315  ","cdadescri":"GUADALUPE - ANTIOQ"}
+,{"cdacodigo":"5318  ","cdadescri":"GUARNE - ANTIOQ"}
+,{"cdacodigo":"5321  ","cdadescri":"GUATAPE - ANTIOQ"}
+,{"cdacodigo":"68298 ","cdadescri":"GAMBITA - SANTAN"}
+,{"cdacodigo":"68307 ","cdadescri":"GIRON - SANTAN"}
+,{"cdacodigo":"68318 ","cdadescri":"GUACA - SANTAN"}
+,{"cdacodigo":"68320 ","cdadescri":"GUADALUPE - SANTAN"}
+,{"cdacodigo":"68322 ","cdadescri":"GUAPOTA - SANTAN"}
+,{"cdacodigo":"68324 ","cdadescri":"GUAVATA - SANTAN"}
+,{"cdacodigo":"68327 ","cdadescri":"GUEPSA - SANTAN"}
+,{"cdacodigo":"68344 ","cdadescri":"HATO - SANTAN"}
+,{"cdacodigo":"68368 ","cdadescri":"JESUS MARIA - SANTAN"}
+,{"cdacodigo":"68370 ","cdadescri":"JORDAN - SANTAN"}
+,{"cdacodigo":"68377 ","cdadescri":"LA BELLEZA - SANTAN"}
+,{"cdacodigo":"68385 ","cdadescri":"LANDAZURI - SANTAN"}
+,{"cdacodigo":"68397 ","cdadescri":"LA PAZ - SANTAN"}
+,{"cdacodigo":"68406 ","cdadescri":"LEBRIJA - SANTAN"}
+,{"cdacodigo":"68418 ","cdadescri":"LOS SANTOS - SANTAN"}
+,{"cdacodigo":"68425 ","cdadescri":"MACARAVITA - SANTAN"}
+,{"cdacodigo":"68432 ","cdadescri":"MALAGA - SANTAN"}
+,{"cdacodigo":"68464 ","cdadescri":"MOGOTES - SANTAN"}
+,{"cdacodigo":"68468 ","cdadescri":"MOLAGAVITA - SANTAN"}
+,{"cdacodigo":"68498 ","cdadescri":"OCAMONTE - SANTAN"}
+,{"cdacodigo":"68500 ","cdadescri":"OIBA - SANTAN"}
+,{"cdacodigo":"68502 ","cdadescri":"ONZAGA - SANTAN"}
+,{"cdacodigo":"68522 ","cdadescri":"PALMAR - SANTAN"}
+,{"cdacodigo":"68524 ","cdadescri":"PALMAS DELSOCORRO - SANTAN"}
+,{"cdacodigo":"68533 ","cdadescri":"PARAMO - SANTAN"}
+,{"cdacodigo":"68547 ","cdadescri":"PIEDECUESTA - SANTAN"}
+,{"cdacodigo":"68549 ","cdadescri":"PINCHOTE - SANTAN"}
+,{"cdacodigo":"68572 ","cdadescri":"PUENTE NACIONAL - SANTAN"}
+,{"cdacodigo":"68573 ","cdadescri":"PUERTO PARRA - SANTAN"}
+,{"cdacodigo":"68575 ","cdadescri":"PUERTO WILCHES - SANTAN"}
+,{"cdacodigo":"68615 ","cdadescri":"RIONEGRO - SANTAN"}
+,{"cdacodigo":"68655 ","cdadescri":"SABANA DE TORRES - SANTAN"}
+,{"cdacodigo":"68669 ","cdadescri":"SAN ANDRES - SANTAN"}
+,{"cdacodigo":"68861 ","cdadescri":"VELEZ - SANTAN"}
+,{"cdacodigo":"68872 ","cdadescri":"VILLANUEVA - SANTAN"}
+,{"cdacodigo":"68895 ","cdadescri":"ZAPATOCA - SANTAN"}
+,{"cdacodigo":"68673 ","cdadescri":"SAN BENITO - SANTAN"}
+,{"cdacodigo":"68679 ","cdadescri":"SAN GIL - SANTAN"}
+,{"cdacodigo":"68682 ","cdadescri":"SAN JOAQUIN - SANTAN"}
+,{"cdacodigo":"68684 ","cdadescri":"SAN JOSE DEMIRANDA - SANTAN"}
+,{"cdacodigo":"68686 ","cdadescri":"SAN MIGUEL - SANTAN"}
+,{"cdacodigo":"68689 ","cdadescri":"SAN VICENTEDE CHUCU - SANTAN"}
+,{"cdacodigo":"68705 ","cdadescri":"SANTA BARBARA - SANTAN"}
+,{"cdacodigo":"68720 ","cdadescri":"SANTA HELENA DEL OPO - SANTAN"}
+,{"cdacodigo":"68745 ","cdadescri":"SIMACOTA - SANTAN"}
+,{"cdacodigo":"68755 ","cdadescri":"SOCORRO - SANTAN"}
+,{"cdacodigo":"68770 ","cdadescri":"SUAITA - SANTAN"}
+,{"cdacodigo":"68773 ","cdadescri":"SUCRE - SANTAN"}
+,{"cdacodigo":"68780 ","cdadescri":"SURATA - SANTAN"}
+,{"cdacodigo":"68820 ","cdadescri":"TONA - SANTAN"}
+,{"cdacodigo":"68855 ","cdadescri":"VALLE DE SAN JOSE - SANTAN"}
+,{"cdacodigo":"70001 ","cdadescri":"SINCELEJO - SUCRE"}
+,{"cdacodigo":"70110 ","cdadescri":"BUENAVISTA - SUCRE"}
+,{"cdacodigo":"70124 ","cdadescri":"CAIMITO - SUCRE"}
+,{"cdacodigo":"70204 ","cdadescri":"COLOSO - SUCRE"}
+,{"cdacodigo":"70215 ","cdadescri":"COROZAL - SUCRE"}
+,{"cdacodigo":"70221 ","cdadescri":"COVENAS - SUCRE"}
+,{"cdacodigo":"70230 ","cdadescri":"CHALAN - SUCRE"}
+,{"cdacodigo":"70233 ","cdadescri":"EL ROBLE - SUCRE"}
+,{"cdacodigo":"70235 ","cdadescri":"GALERAS - SUCRE"}
+,{"cdacodigo":"70265 ","cdadescri":"GUARANDA - SUCRE"}
+,{"cdacodigo":"70400 ","cdadescri":"LA UNION - SUCRE"}
+,{"cdacodigo":"70418 ","cdadescri":"LOS PALMITOS - SUCRE"}
+,{"cdacodigo":"70429 ","cdadescri":"MAJAGUAL - SUCRE"}
+,{"cdacodigo":"70473 ","cdadescri":"MORROA - SUCRE"}
+,{"cdacodigo":"70508 ","cdadescri":"OVEJAS - SUCRE"}
+,{"cdacodigo":"70523 ","cdadescri":"PALMITO - SUCRE"}
+,{"cdacodigo":"70670 ","cdadescri":"SAMPUES - SUCRE"}
+,{"cdacodigo":"70678 ","cdadescri":"SAN BENITOABAD - SUCRE"}
+,{"cdacodigo":"70702 ","cdadescri":"SAN JUAN DEBETULIA - SUCRE"}
+,{"cdacodigo":"70708 ","cdadescri":"SAN MARCOS - SUCRE"}
+,{"cdacodigo":"70713 ","cdadescri":"SAN ONOFRE - SUCRE"}
+,{"cdacodigo":"70717 ","cdadescri":"SAN PEDRO - SUCRE"}
+,{"cdacodigo":"70742 ","cdadescri":"SINCE - SUCRE"}
+,{"cdacodigo":"70771 ","cdadescri":"SUCRE - SUCRE"}
+,{"cdacodigo":"70820 ","cdadescri":"SANTIAGO DETOLU - SUCRE"}
+,{"cdacodigo":"70823 ","cdadescri":"TOLU VIEJO - SUCRE"}
+,{"cdacodigo":"73001 ","cdadescri":"IBAGUE - TOLIMA"}
+,{"cdacodigo":"73024 ","cdadescri":"ALPUJARRA - TOLIMA"}
+,{"cdacodigo":"73026 ","cdadescri":"ALVARADO - TOLIMA"}
+,{"cdacodigo":"73030 ","cdadescri":"AMBALEMA - TOLIMA"}
+,{"cdacodigo":"73055 ","cdadescri":"ARMERO - TOLIMA"}
+,{"cdacodigo":"73067 ","cdadescri":"ATACO - TOLIMA"}
+,{"cdacodigo":"73124 ","cdadescri":"CAJAMARCA - TOLIMA"}
+,{"cdacodigo":"73148 ","cdadescri":"CARMEN DE APICALA - TOLIMA"}
+,{"cdacodigo":"73152 ","cdadescri":"CASABIANCA - TOLIMA"}
+,{"cdacodigo":"73168 ","cdadescri":"CHAPARRAL - TOLIMA"}
+,{"cdacodigo":"73200 ","cdadescri":"COELLO - TOLIMA"}
+,{"cdacodigo":"73217 ","cdadescri":"COYAIMA - TOLIMA"}
+,{"cdacodigo":"73226 ","cdadescri":"CUNDAY - TOLIMA"}
+,{"cdacodigo":"73268 ","cdadescri":"ESPINAL - TOLIMA"}
+,{"cdacodigo":"73270 ","cdadescri":"FALAN - TOLIMA"}
+,{"cdacodigo":"73275 ","cdadescri":"FLANDES - TOLIMA"}
+,{"cdacodigo":"73283 ","cdadescri":"FRESNO - TOLIMA"}
+,{"cdacodigo":"73319 ","cdadescri":"GUAMO - TOLIMA"}
+,{"cdacodigo":"73347 ","cdadescri":"HERVEO - TOLIMA"}
+,{"cdacodigo":"73349 ","cdadescri":"HONDA - TOLIMA"}
+,{"cdacodigo":"73352 ","cdadescri":"ICONONZO - TOLIMA"}
+,{"cdacodigo":"25288 ","cdadescri":"FUQUENE - CUNDIN"}
+,{"cdacodigo":"25200 ","cdadescri":"COGUA - CUNDIN"}
+,{"cdacodigo":"25214 ","cdadescri":"COTA - CUNDIN"}
+,{"cdacodigo":"25224 ","cdadescri":"CUCUNUBA - CUNDIN"}
+,{"cdacodigo":"25258 ","cdadescri":"EL PENON - CUNDIN"}
+,{"cdacodigo":"25260 ","cdadescri":"EL ROSAL - CUNDIN"}
+,{"cdacodigo":"25269 ","cdadescri":"FACATATIVA - CUNDIN"}
+,{"cdacodigo":"25290 ","cdadescri":"FUSAGASUGA - CUNDIN"}
+,{"cdacodigo":"25293 ","cdadescri":"GACHALA - CUNDIN"}
+,{"cdacodigo":"25295 ","cdadescri":"GACHANCIPA - CUNDIN"}
+,{"cdacodigo":"25297 ","cdadescri":"GACHETA - CUNDIN"}
+,{"cdacodigo":"25299 ","cdadescri":"GAMA - CUNDIN"}
+,{"cdacodigo":"25307 ","cdadescri":"GIRARDOT - CUNDIN"}
+,{"cdacodigo":"25312 ","cdadescri":"GRANADA - CUNDIN"}
+,{"cdacodigo":"25317 ","cdadescri":"GUACHETA - CUNDIN"}
+,{"cdacodigo":"25320 ","cdadescri":"GUADUAS - CUNDIN"}
+,{"cdacodigo":"25322 ","cdadescri":"GUASCA - CUNDIN"}
+,{"cdacodigo":"25324 ","cdadescri":"GUATAQUI - CUNDIN"}
+,{"cdacodigo":"25326 ","cdadescri":"GUATAVITA - CUNDIN"}
+,{"cdacodigo":"25328 ","cdadescri":"GUAYABAL DESIQUIMA - CUNDIN"}
+,{"cdacodigo":"25335 ","cdadescri":"GUAYABETAL - CUNDIN"}
+,{"cdacodigo":"25339 ","cdadescri":"GUTIERREZ - CUNDIN"}
+,{"cdacodigo":"25368 ","cdadescri":"JERUSALEN - CUNDIN"}
+,{"cdacodigo":"25372 ","cdadescri":"JUNIN - CUNDIN"}
+,{"cdacodigo":"25377 ","cdadescri":"LA CALERA - CUNDIN"}
+,{"cdacodigo":"25386 ","cdadescri":"LA MESA - CUNDIN"}
+,{"cdacodigo":"25394 ","cdadescri":"LA PALMA - CUNDIN"}
+,{"cdacodigo":"25398 ","cdadescri":"LA PENA - CUNDIN"}
+,{"cdacodigo":"25402 ","cdadescri":"LA VEGA - CUNDIN"}
+,{"cdacodigo":"25407 ","cdadescri":"LENGUAZAQUE - CUNDIN"}
+,{"cdacodigo":"25426 ","cdadescri":"MACHETA - CUNDIN"}
+,{"cdacodigo":"25430 ","cdadescri":"MADRID - CUNDIN"}
+,{"cdacodigo":"25438 ","cdadescri":"MEDINA - CUNDIN"}
+,{"cdacodigo":"25473 ","cdadescri":"MOSQUERA - CUNDIN"}
+,{"cdacodigo":"25483 ","cdadescri":"NARINO - CUNDIN"}
+,{"cdacodigo":"25486 ","cdadescri":"NEMOCON - CUNDIN"}
+,{"cdacodigo":"25488 ","cdadescri":"NILO - CUNDIN"}
+,{"cdacodigo":"25489 ","cdadescri":"NIMAIMA - CUNDIN"}
+,{"cdacodigo":"25491 ","cdadescri":"NOCAIMA - CUNDIN"}
+,{"cdacodigo":"25506 ","cdadescri":"VENECIA - CUNDIN"}
+,{"cdacodigo":"25513 ","cdadescri":"PACHO - CUNDIN"}
+,{"cdacodigo":"25518 ","cdadescri":"PAIME - CUNDIN"}
+,{"cdacodigo":"25524 ","cdadescri":"PANDI - CUNDIN"}
+,{"cdacodigo":"25530 ","cdadescri":"PARATEBUENO - CUNDIN"}
+,{"cdacodigo":"25535 ","cdadescri":"PASCA - CUNDIN"}
+,{"cdacodigo":"25572 ","cdadescri":"PUERTO SALGAR - CUNDIN"}
+,{"cdacodigo":"25580 ","cdadescri":"PULI - CUNDIN"}
+,{"cdacodigo":"25592 ","cdadescri":"QUEBRADANEGRA - CUNDIN"}
+,{"cdacodigo":"25594 ","cdadescri":"QUETAME - CUNDIN"}
+,{"cdacodigo":"25596 ","cdadescri":"QUIPILE - CUNDIN"}
+,{"cdacodigo":"25599 ","cdadescri":"APULO - CUNDIN"}
+,{"cdacodigo":"25645 ","cdadescri":"SAN ANTONIODEL TEQU - CUNDIN"}
+,{"cdacodigo":"25649 ","cdadescri":"SAN BERNARDO - CUNDIN"}
+,{"cdacodigo":"25653 ","cdadescri":"SAN CAYETANO - CUNDIN"}
+,{"cdacodigo":"25658 ","cdadescri":"SAN FRANCISCO - CUNDIN"}
+,{"cdacodigo":"25662 ","cdadescri":"SAN JUAN DERIO SECO - CUNDIN"}
+,{"cdacodigo":"25718 ","cdadescri":"SASAIMA - CUNDIN"}
+,{"cdacodigo":"25736 ","cdadescri":"SESQUILE - CUNDIN"}
+,{"cdacodigo":"25740 ","cdadescri":"SIBATE - CUNDIN"}
+,{"cdacodigo":"25743 ","cdadescri":"SILVANIA - CUNDIN"}
+,{"cdacodigo":"25745 ","cdadescri":"SIMIJACA - CUNDIN"}
+,{"cdacodigo":"25754 ","cdadescri":"SOACHA - CUNDIN"}
+,{"cdacodigo":"25758 ","cdadescri":"SOPO - CUNDIN"}
+,{"cdacodigo":"25769 ","cdadescri":"SUBACHOQUE - CUNDIN"}
+,{"cdacodigo":"25777 ","cdadescri":"SUPATA - CUNDIN"}
+,{"cdacodigo":"25779 ","cdadescri":"SUSA - CUNDIN"}
+,{"cdacodigo":"25781 ","cdadescri":"SUTATAUSA - CUNDIN"}
+,{"cdacodigo":"25785 ","cdadescri":"TABIO - CUNDIN"}
+,{"cdacodigo":"44560 ","cdadescri":"MANAURE - LA GUA"}
+,{"cdacodigo":"44650 ","cdadescri":"SAN JUAN DEL CESAR - LA GUA"}
+,{"cdacodigo":"44847 ","cdadescri":"URIBIA - LA GUA"}
+,{"cdacodigo":"44855 ","cdadescri":"URUMITA - LA GUA"}
+,{"cdacodigo":"44874 ","cdadescri":"VILLANUEVA - LA GUA"}
+,{"cdacodigo":"47001 ","cdadescri":"SANTA MARTA - MAGDAL"}
+,{"cdacodigo":"47030 ","cdadescri":"ALGARROBO - MAGDAL"}
+,{"cdacodigo":"47053 ","cdadescri":"ARACATACA - MAGDAL"}
+,{"cdacodigo":"47058 ","cdadescri":"ARIGUANI - MAGDAL"}
+,{"cdacodigo":"47161 ","cdadescri":"CERRO SAN ANTONIO - MAGDAL"}
+,{"cdacodigo":"47170 ","cdadescri":"CHIVOLO - MAGDAL"}
+,{"cdacodigo":"47189 ","cdadescri":"CIENAGA - MAGDAL"}
+,{"cdacodigo":"47205 ","cdadescri":"CONCORDIA - MAGDAL"}
+,{"cdacodigo":"47245 ","cdadescri":"EL BANCO - MAGDAL"}
+,{"cdacodigo":"47258 ","cdadescri":"EL PINON - MAGDAL"}
+,{"cdacodigo":"47268 ","cdadescri":"EL RETEN - MAGDAL"}
+,{"cdacodigo":"47288 ","cdadescri":"FUNDACION - MAGDAL"}
+,{"cdacodigo":"47318 ","cdadescri":"GUAMAL - MAGDAL"}
+,{"cdacodigo":"47460 ","cdadescri":"NUEVA GRANADA - MAGDAL"}
+,{"cdacodigo":"47541 ","cdadescri":"PEDRAZA - MAGDAL"}
+,{"cdacodigo":"47545 ","cdadescri":"PIJINO DELCARMEN - MAGDAL"}
+,{"cdacodigo":"47555 ","cdadescri":"PLATO - MAGDAL"}
+,{"cdacodigo":"47570 ","cdadescri":"PUEBLOVIEJO - MAGDAL"}
+,{"cdacodigo":"47605 ","cdadescri":"REMOLINO - MAGDAL"}
+,{"cdacodigo":"47660 ","cdadescri":"SABANAS DE SANANGEL - MAGDAL"}
+,{"cdacodigo":"47675 ","cdadescri":"SALAMINA - MAGDAL"}
+,{"cdacodigo":"47692 ","cdadescri":"SAN SEBASTIAN DE BUE - MAGDAL"}
+,{"cdacodigo":"47703 ","cdadescri":"SAN ZENON - MAGDAL"}
+,{"cdacodigo":"47707 ","cdadescri":"SANTA ANA - MAGDAL"}
+,{"cdacodigo":"47720 ","cdadescri":"SANTA BARBARA DE PIN - MAGDAL"}
+,{"cdacodigo":"47745 ","cdadescri":"SITIONUEVO - MAGDAL"}
+,{"cdacodigo":"47798 ","cdadescri":"TENERIFE - MAGDAL"}
+,{"cdacodigo":"47960 ","cdadescri":"ZAPAYAN - MAGDAL"}
+,{"cdacodigo":"47980 ","cdadescri":"ZONA BANANERA - MAGDAL"}
+,{"cdacodigo":"50001 ","cdadescri":"VILLAVICENCIO - META"}
+,{"cdacodigo":"50006 ","cdadescri":"ACACIAS - META"}
+,{"cdacodigo":"50110 ","cdadescri":"BARRANCA DEUPIA - META"}
+,{"cdacodigo":"50124 ","cdadescri":"CABUYARO - META"}
+,{"cdacodigo":"50150 ","cdadescri":"CASTILLA LANUEVA - META"}
+,{"cdacodigo":"50223 ","cdadescri":"CUBARRAL - META"}
+,{"cdacodigo":"50226 ","cdadescri":"CUMARAL - META"}
+,{"cdacodigo":"50245 ","cdadescri":"EL CALVARIO - META"}
+,{"cdacodigo":"50251 ","cdadescri":"EL CASTILLO - META"}
+,{"cdacodigo":"50270 ","cdadescri":"EL DORADO - META"}
+,{"cdacodigo":"50287 ","cdadescri":"FUENTE DE ORO - META"}
+,{"cdacodigo":"50313 ","cdadescri":"GRANADA - META"}
+,{"cdacodigo":"50318 ","cdadescri":"GUAMAL - META"}
+,{"cdacodigo":"50325 ","cdadescri":"MAPIRIPAN - META"}
+,{"cdacodigo":"50330 ","cdadescri":"MESETAS - META"}
+,{"cdacodigo":"50350 ","cdadescri":"LA MACARENA - META"}
+,{"cdacodigo":"50370 ","cdadescri":"URIBE - META"}
+,{"cdacodigo":"50400 ","cdadescri":"LEJANIAS - META"}
+,{"cdacodigo":"50450 ","cdadescri":"PUERTO CONCORDIA - META"}
+,{"cdacodigo":"50573 ","cdadescri":"PUERTO LOPEZ - META"}
+,{"cdacodigo":"50577 ","cdadescri":"PUERTO LLERAS - META"}
+,{"cdacodigo":"50590 ","cdadescri":"PUERTO RICO - META"}
+,{"cdacodigo":"50606 ","cdadescri":"RESTREPO - META"}
+,{"cdacodigo":"50680 ","cdadescri":"SAN CARLOSDE GUAROA - META"}
+,{"cdacodigo":"50683 ","cdadescri":"SAN JUAN DEARAMA - META"}
+,{"cdacodigo":"50686 ","cdadescri":"SAN JUANITO - META"}
+,{"cdacodigo":"50689 ","cdadescri":"SAN MARTIN - META"}
+,{"cdacodigo":"50711 ","cdadescri":"VISTAHERMOSA - META"}
+,{"cdacodigo":"52001 ","cdadescri":"PASTO - NARINO"}
+,{"cdacodigo":"52019 ","cdadescri":"ALBAN - NARINO"}
+,{"cdacodigo":"52022 ","cdadescri":"ALDANA - NARINO"}
+,{"cdacodigo":"52036 ","cdadescri":"ANCUYA - NARINO"}
+,{"cdacodigo":"52051 ","cdadescri":"ARBOLEDA - NARINO"}
+,{"cdacodigo":"52079 ","cdadescri":"BARBACOAS - NARINO"}
+,{"cdacodigo":"52083 ","cdadescri":"BELEN - NARINO"}
+,{"cdacodigo":"52110 ","cdadescri":"BUESACO - NARINO"}
+,{"cdacodigo":"52203 ","cdadescri":"COLON - NARINO"}
+,{"cdacodigo":"52207 ","cdadescri":"CONSACA - NARINO"}
+,{"cdacodigo":"52210 ","cdadescri":"CONTADERO - NARINO"}
+,{"cdacodigo":"52215 ","cdadescri":"CORDOBA - NARINO"}
+,{"cdacodigo":"52224 ","cdadescri":"CUASPUD - NARINO"}
+,{"cdacodigo":"52227 ","cdadescri":"CUMBAL - NARINO"}
+,{"cdacodigo":"52233 ","cdadescri":"CUMBITARA - NARINO"}
+,{"cdacodigo":"52240 ","cdadescri":"CHACHAGUI - NARINO"}
+,{"cdacodigo":"52250 ","cdadescri":"EL CHARCO - NARINO"}
+,{"cdacodigo":"52254 ","cdadescri":"EL PENOL - NARINO"}
+,{"cdacodigo":"52256 ","cdadescri":"EL ROSARIO - NARINO"}
+,{"cdacodigo":"52258 ","cdadescri":"EL TABLON DE GOMEZ - NARINO"}
+,{"cdacodigo":"52260 ","cdadescri":"EL TAMBO - NARINO"}
+,{"cdacodigo":"52287 ","cdadescri":"FUNES - NARINO"}
+,{"cdacodigo":"52317 ","cdadescri":"GUACHUCAL - NARINO"}
+,{"cdacodigo":"52323 ","cdadescri":"GUALMATAN - NARINO"}
+,{"cdacodigo":"52352 ","cdadescri":"ILES - NARINO"}
+,{"cdacodigo":"52354 ","cdadescri":"IMUES - NARINO"}
+,{"cdacodigo":"52356 ","cdadescri":"IPIALES - NARINO"}
+,{"cdacodigo":"52378 ","cdadescri":"LA CRUZ - NARINO"}
+,{"cdacodigo":"52381 ","cdadescri":"LA FLORIDA - NARINO"}
+,{"cdacodigo":"52385 ","cdadescri":"LA LLANADA - NARINO"}
+,{"cdacodigo":"52390 ","cdadescri":"LA TOLA - NARINO"}
+,{"cdacodigo":"52399 ","cdadescri":"LA UNION - NARINO"}
+,{"cdacodigo":"52411 ","cdadescri":"LINARES - NARINO"}
+,{"cdacodigo":"52418 ","cdadescri":"LOS ANDES - NARINO"}
+,{"cdacodigo":"52427 ","cdadescri":"MAGUI - NARINO"}
+,{"cdacodigo":"52435 ","cdadescri":"MALLAMA - NARINO"}
+,{"cdacodigo":"52473 ","cdadescri":"MOSQUERA - NARINO"}
+,{"cdacodigo":"52480 ","cdadescri":"NARINO - NARINO"}
+,{"cdacodigo":"52490 ","cdadescri":"OLAYA HERRERA - NARINO"}
+,{"cdacodigo":"52506 ","cdadescri":"OSPINA - NARINO"}
+,{"cdacodigo":"52520 ","cdadescri":"FRANCISCO PIZARRO - NARINO"}
+,{"cdacodigo":"52540 ","cdadescri":"POLICARPA - NARINO"}
+,{"cdacodigo":"52560 ","cdadescri":"POTOSI - NARINO"}
+,{"cdacodigo":"52565 ","cdadescri":"PROVIDENCIA - NARINO"}
+,{"cdacodigo":"52573 ","cdadescri":"PUERRES - NARINO"}
+,{"cdacodigo":"52585 ","cdadescri":"PUPIALES - NARINO"}
+,{"cdacodigo":"99790 ","cdadescri":"CARMEN DE BOLIVAR - BOLIVA"}
+,{"cdacodigo":"T     ","cdadescri":"TODAS - TODOS"}
+,{"cdacodigo":"52612 ","cdadescri":"RICAURTE - NARINO"}
+,{"cdacodigo":"52621 ","cdadescri":"ROBERTO PAYAN - NARINO"}
+,{"cdacodigo":"52678 ","cdadescri":"SAMANIEGO - NARINO"}
+,{"cdacodigo":"52683 ","cdadescri":"SANDONA - NARINO"}
+,{"cdacodigo":"52685 ","cdadescri":"SAN BERNARDO - NARINO"}
+,{"cdacodigo":"52687 ","cdadescri":"SAN LORENZO - NARINO"}
+,{"cdacodigo":"52693 ","cdadescri":"SAN PABLO - NARINO"}
+,{"cdacodigo":"52694 ","cdadescri":"SAN PEDRO DE CARTAGO - NARINO"}
+,{"cdacodigo":"52696 ","cdadescri":"SANTA BARBARA - NARINO"}
+,{"cdacodigo":"52699 ","cdadescri":"SANTACRUZ - NARINO"}
+,{"cdacodigo":"52720 ","cdadescri":"SAPUYES - NARINO"}
+,{"cdacodigo":"52786 ","cdadescri":"TAMINANGO - NARINO"}
+,{"cdacodigo":"52788 ","cdadescri":"TANGUA - NARINO"}
+,{"cdacodigo":"52835 ","cdadescri":"TUMACO - NARINO"}
+,{"cdacodigo":"52838 ","cdadescri":"TUQUERRES - NARINO"}
+,{"cdacodigo":"54001 ","cdadescri":"CUCUTA - NORTE"}
+,{"cdacodigo":"54003 ","cdadescri":"ABREGO - NORTE"}
+,{"cdacodigo":"54051 ","cdadescri":"ARBOLEDAS - NORTE"}
+,{"cdacodigo":"54099 ","cdadescri":"BOCHALEMA - NORTE"}
+,{"cdacodigo":"54109 ","cdadescri":"BUCARASICA - NORTE"}
+,{"cdacodigo":"54125 ","cdadescri":"CACOTA - NORTE"}
+,{"cdacodigo":"54128 ","cdadescri":"CACHIRA - NORTE"}
+,{"cdacodigo":"54172 ","cdadescri":"CHINACOTA - NORTE"}
+,{"cdacodigo":"54174 ","cdadescri":"CHITAGA - NORTE"}
+,{"cdacodigo":"54206 ","cdadescri":"CONVENCION - NORTE"}
+,{"cdacodigo":"54223 ","cdadescri":"CUCUTILLA - NORTE"}
+,{"cdacodigo":"54239 ","cdadescri":"DURANIA - NORTE"}
+,{"cdacodigo":"54245 ","cdadescri":"EL CARMEN - NORTE"}
+,{"cdacodigo":"54250 ","cdadescri":"EL TARRA - NORTE"}
+,{"cdacodigo":"54261 ","cdadescri":"EL ZULIA - NORTE"}
+,{"cdacodigo":"54313 ","cdadescri":"GRAMALOTE - NORTE"}
+,{"cdacodigo":"54344 ","cdadescri":"HACARI - NORTE"}
+,{"cdacodigo":"54347 ","cdadescri":"HERRAN - NORTE"}
+,{"cdacodigo":"54377 ","cdadescri":"LABATECA - NORTE"}
+,{"cdacodigo":"54385 ","cdadescri":"LA ESPERANZA - NORTE"}
+,{"cdacodigo":"54398 ","cdadescri":"LA PLAYA - NORTE"}
+,{"cdacodigo":"66045 ","cdadescri":"APIA - RISARA"}
+,{"cdacodigo":"66075 ","cdadescri":"BALBOA - RISARA"}
+,{"cdacodigo":"66088 ","cdadescri":"BELEN DE UMBRIA - RISARA"}
+,{"cdacodigo":"66170 ","cdadescri":"DOSQUEBRADAS - RISARA"}
+,{"cdacodigo":"54405 ","cdadescri":"LOS PATIOS - NORTE"}
+,{"cdacodigo":"54418 ","cdadescri":"LOURDES - NORTE"}
+,{"cdacodigo":"54498 ","cdadescri":"OCANA - NORTE"}
+,{"cdacodigo":"54518 ","cdadescri":"PAMPLONA - NORTE"}
+,{"cdacodigo":"54520 ","cdadescri":"PAMPLONITA - NORTE"}
+,{"cdacodigo":"54599 ","cdadescri":"RAGONVALIA - NORTE"}
+,{"cdacodigo":"54660 ","cdadescri":"SALAZAR - NORTE"}
+,{"cdacodigo":"54670 ","cdadescri":"SAN CALIXTO - NORTE"}
+,{"cdacodigo":"54673 ","cdadescri":"SAN CAYETANO - NORTE"}
+,{"cdacodigo":"54680 ","cdadescri":"SANTIAGO - NORTE"}
+,{"cdacodigo":"54720 ","cdadescri":"SARDINATA - NORTE"}
+,{"cdacodigo":"54743 ","cdadescri":"SILOS - NORTE"}
+,{"cdacodigo":"54800 ","cdadescri":"TEORAMA - NORTE"}
+,{"cdacodigo":"54810 ","cdadescri":"TIBU - NORTE"}
+,{"cdacodigo":"54820 ","cdadescri":"TOLEDO - NORTE"}
+,{"cdacodigo":"54871 ","cdadescri":"VILLA CARO - NORTE"}
+,{"cdacodigo":"54874 ","cdadescri":"VILLA DEL ROSARIO - NORTE"}
+,{"cdacodigo":"63001 ","cdadescri":"ARMENIA - QUINDI"}
+,{"cdacodigo":"63111 ","cdadescri":"BUENAVISTA - QUINDI"}
+,{"cdacodigo":"63130 ","cdadescri":"CALARCA - QUINDI"}
+,{"cdacodigo":"63190 ","cdadescri":"CIRCASIA - QUINDI"}
+,{"cdacodigo":"63212 ","cdadescri":"CORDOBA - QUINDI"}
+,{"cdacodigo":"63272 ","cdadescri":"FILANDIA - QUINDI"}
+,{"cdacodigo":"63302 ","cdadescri":"GENOVA - QUINDI"}
+,{"cdacodigo":"63401 ","cdadescri":"LA TEBAIDA - QUINDI"}
+,{"cdacodigo":"63470 ","cdadescri":"MONTENEGRO - QUINDI"}
+,{"cdacodigo":"63548 ","cdadescri":"PIJAO - QUINDI"}
+,{"cdacodigo":"63594 ","cdadescri":"QUIMBAYA - QUINDI"}
+,{"cdacodigo":"63690 ","cdadescri":"SALENTO - QUINDI"}
+,{"cdacodigo":"66383 ","cdadescri":"LA CELIA - RISARA"}
+,{"cdacodigo":"66400 ","cdadescri":"LA VIRGINIA - RISARA"}
+,{"cdacodigo":"66440 ","cdadescri":"MARSELLA - RISARA"}
+,{"cdacodigo":"66456 ","cdadescri":"MISTRATO - RISARA"}
+,{"cdacodigo":"66572 ","cdadescri":"PUEBLO RICO - RISARA"}
+,{"cdacodigo":"66594 ","cdadescri":"QUINCHIA - RISARA"}
+,{"cdacodigo":"66682 ","cdadescri":"SANTA ROSADE CABAL - RISARA"}
+,{"cdacodigo":"66687 ","cdadescri":"SANTUARIO - RISARA"}
+,{"cdacodigo":"68013 ","cdadescri":"AGUADA - SANTAN"}
+,{"cdacodigo":"68020 ","cdadescri":"ALBANIA - SANTAN"}
+,{"cdacodigo":"68051 ","cdadescri":"ARATOCA - SANTAN"}
+,{"cdacodigo":"68077 ","cdadescri":"BARBOSA - SANTAN"}
+,{"cdacodigo":"68079 ","cdadescri":"BARICHARA - SANTAN"}
+,{"cdacodigo":"68081 ","cdadescri":"BARRANCABERMEJA - SANTAN"}
+,{"cdacodigo":"68092 ","cdadescri":"BETULIA - SANTAN"}
+,{"cdacodigo":"68101 ","cdadescri":"BOLIVAR - SANTAN"}
+,{"cdacodigo":"68121 ","cdadescri":"CABRERA - SANTAN"}
+,{"cdacodigo":"68132 ","cdadescri":"CALIFORNIA - SANTAN"}
+,{"cdacodigo":"68147 ","cdadescri":"CAPITANEJO - SANTAN"}
+,{"cdacodigo":"68152 ","cdadescri":"CARCASI - SANTAN"}
+,{"cdacodigo":"68160 ","cdadescri":"CEPITA - SANTAN"}
+,{"cdacodigo":"68162 ","cdadescri":"CERRITO - SANTAN"}
+,{"cdacodigo":"68167 ","cdadescri":"CHARALA - SANTAN"}
+,{"cdacodigo":"68169 ","cdadescri":"CHARTA - SANTAN"}
+,{"cdacodigo":"68176 ","cdadescri":"CHIMA - SANTAN"}
+,{"cdacodigo":"68179 ","cdadescri":"CHIPATA - SANTAN"}
+,{"cdacodigo":"68190 ","cdadescri":"CIMITARRA - SANTAN"}
+,{"cdacodigo":"68207 ","cdadescri":"CONCEPCION - SANTAN"}
+,{"cdacodigo":"68209 ","cdadescri":"CONFINES - SANTAN"}
+,{"cdacodigo":"68211 ","cdadescri":"CONTRATACION - SANTAN"}
+,{"cdacodigo":"68217 ","cdadescri":"COROMORO - SANTAN"}
+,{"cdacodigo":"68229 ","cdadescri":"CURITI - SANTAN"}
+,{"cdacodigo":"68245 ","cdadescri":"EL GUACAMAYO - SANTAN"}
+,{"cdacodigo":"68250 ","cdadescri":"EL PENON - SANTAN"}
+,{"cdacodigo":"68255 ","cdadescri":"EL PLAYON - SANTAN"}
+,{"cdacodigo":"68264 ","cdadescri":"ENCINO - SANTAN"}
+,{"cdacodigo":"68266 ","cdadescri":"ENCISO - SANTAN"}
+,{"cdacodigo":"68271 ","cdadescri":"FLORIAN - SANTAN"}
+,{"cdacodigo":"68296 ","cdadescri":"GALAN - SANTAN"}
+,{"cdacodigo":"41396 ","cdadescri":"LA PLATA - HUILA"}
+,{"cdacodigo":"41483 ","cdadescri":"NATAGA - HUILA"}
+,{"cdacodigo":"41503 ","cdadescri":"OPORAPA - HUILA"}
+,{"cdacodigo":"41518 ","cdadescri":"PAICOL - HUILA"}
+,{"cdacodigo":"41524 ","cdadescri":"PALERMO - HUILA"}
+,{"cdacodigo":"41530 ","cdadescri":"PALESTINA - HUILA"}
+,{"cdacodigo":"41548 ","cdadescri":"PITAL - HUILA"}
+,{"cdacodigo":"41551 ","cdadescri":"PITALITO - HUILA"}
+,{"cdacodigo":"41615 ","cdadescri":"RIVERA - HUILA"}
+,{"cdacodigo":"41660 ","cdadescri":"SALADOBLANCO - HUILA"}
+,{"cdacodigo":"41668 ","cdadescri":"SAN AGUSTIN - HUILA"}
+,{"cdacodigo":"41676 ","cdadescri":"SANTA MARIA - HUILA"}
+,{"cdacodigo":"41770 ","cdadescri":"SUAZA - HUILA"}
+,{"cdacodigo":"41791 ","cdadescri":"TARQUI - HUILA"}
+,{"cdacodigo":"41797 ","cdadescri":"TESALIA - HUILA"}
+,{"cdacodigo":"41799 ","cdadescri":"TELLO - HUILA"}
+,{"cdacodigo":"41801 ","cdadescri":"TERUEL - HUILA"}
+,{"cdacodigo":"41872 ","cdadescri":"VILLAVIEJA - HUILA"}
+,{"cdacodigo":"41885 ","cdadescri":"YAGUARA - HUILA"}
+,{"cdacodigo":"44001 ","cdadescri":"RIOHACHA - LA GUA"}
+,{"cdacodigo":"44035 ","cdadescri":"ALBANIA - LA GUA"}
+,{"cdacodigo":"44078 ","cdadescri":"BARRANCAS - LA GUA"}
+,{"cdacodigo":"44090 ","cdadescri":"DIBULLA - LA GUA"}
+,{"cdacodigo":"44098 ","cdadescri":"DISTRACCION - LA GUA"}
+,{"cdacodigo":"44110 ","cdadescri":"EL MOLINO - LA GUA"}
+,{"cdacodigo":"44279 ","cdadescri":"FONSECA - LA GUA"}
+,{"cdacodigo":"44420 ","cdadescri":"LA JAGUA DEL PILAR - LA GUA"}
+,{"cdacodigo":"44430 ","cdadescri":"MAICAO - LA GUA"}
+]

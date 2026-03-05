@@ -1,0 +1,21 @@
+ El volumen de la unidad \\192.168.200.165\www no tiene etiqueta.
+ El n£mero de serie del volumen es: 9C6E-31CA
+
+ Directorio de \\192.168.200.165\www\SAGRILAFT\MOCK
+
+13/02/2024  15:56    <DIR>          .
+13/02/2024  15:56    <DIR>          ..
+29/01/2024  11:20    <DIR>          ATTACHMENTS
+13/02/2024  07:50    <DIR>          BACK
+12/02/2024  08:49    <DIR>          CSS
+13/02/2024  15:56                 0 estructura_archivos_sagrilaft.txt
+29/01/2024  11:20    <DIR>          FRONT
+20/12/2023  18:39             4.549 generador-token.php
+20/12/2023  20:18    <DIR>          IMG
+18/01/2024  23:29             6.272 index.php
+12/02/2024  08:50    <DIR>          JS
+13/02/2024  09:54           322.780 lobby.php
+22/01/2024  15:21    <DIR>          RESOURCES
+18/01/2024  22:43    <DIR>          webfonts
+               4 archivos        333.601 bytes
+              10 dirs  101.248.786.432 bytes libres
